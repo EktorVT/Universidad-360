@@ -18,7 +18,7 @@ Al ser una aplicación nativa para Meta Quest, no necesitas herramientas de desa
 
 Si eres desarrollador y deseas modificar o inspeccionar el proyecto, estas son las herramientas utilizadas:
 
-*   **Motor de Desarrollo:** [OpenSpace3D](https://openspace3d.com) (Entorno de desarrollo colaborativo para proyectos AR/VR).
+*   **Motor de Desarrollo:** [OpenSpace3D](https://openspace3d.com) (Entorno de desarrollo colaborativo para proyectos AR/VR) en su versión 1.95 .
 *   **Captura de Entorno:** Fotografías equirectangulares de alta resolución tomadas con cámara 360 profesional en el campus Salinas.
 *   **Lenguaje de Programación:** Lenguaje **Scol** (utilizado internamente por el motor para la gestión de escenas y renderizado 3D).
 *   **Plataforma Objetivo:** Ecosistema Meta Quest (Meta Quest 2, Meta Quest 3 y Meta Quest Pro).
