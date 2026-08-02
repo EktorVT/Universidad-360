@@ -1,0 +1,2 @@
+_load "tools/os3dplayer/os3dload.pkg"
+main "proyectos/proyecto universidad 360/universidad 360.xos" "Universidad 360" "1280" "720" 0
