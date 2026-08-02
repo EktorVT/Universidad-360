@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<PLUGIN name="Advanced Raycast" version="1.0" type="rendering">
+  <DESCRIPTION loc="OS3DADVRAYCAST_DESC">Change the mouse picking method for the scene</DESCRIPTION>
+  <HELP loc="OS3DADVRAYCAST_HELP">http://www.openspace3d.com/documentation/fr/plugits/rendering/advraycastplugit.html</HELP>
+  <RESOURCE/>
+  <EDITOR userLevel="expert">
+    <SCRIPT path="./eadvancedRaycast.pkg" />
+    <PARAM name="init" type="value" />
+    <PARAM name="mode" type="value" />
+  </EDITOR>
+  <CLIENT minstance="false">
+    <SCRIPT path="./cadvancedRaycast.pkg" />
+    <ACTION name="Enable avanced raycast"/>
+    <ACTION name="Disable avanced raycast"/>
+    <ACTION name="Set raycast mode">
+      <ENUM value="Fast" />
+      <ENUM value="Limited" />
+      <ENUM value="Precise" />
+    </ACTION>
+  </CLIENT>
+</PLUGIN>

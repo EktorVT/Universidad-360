@@ -1,0 +1,8 @@
+LANGUAGE french
+OS3DPHYSICTOOLS_DESC Gestion des objets physique
+OS3DPHYSICTOOLS_HELP http://www.openspace3d.com/documentation/fr/plugits/physics/phytoolsplugit.html
+OS3DPHYSICTOOLS_0001 Annuler la gravité sur l'objet
+OS3DPHYSICTOOLS_0004 Activez le gèle automatique
+OS3DPHYSICTOOLS_0005 Nom de l'objet
+OS3DPHYSICTOOLS_0006 Contrainte sur Y
+OS3DPHYSICTOOLS_0007 Utiliser les coordonnées locales

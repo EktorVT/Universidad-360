@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<PLUGIN name="Custom interface" version="1.0" type="interface">
+  <DESCRIPTION loc="OS3DCUSTOMINTERFACE_DESC">Allows to create a completely customizable interface</DESCRIPTION>
+  <HELP loc="OS3DCUSTOMINTERFACE_HELP">http://www.openspace3d.com/documentation/en/plugits/interface/custominterface.html</HELP>
+  <EDITOR>
+    <SCRIPT path="./ecustominterface.pkg" />
+    <PARAM name="objectMat" type="mesh"/>
+    <PARAM name="materialMat" type="material" />
+    <PARAM name="parent3D" type="node"/>
+    <PARAM name="isbcolor" type="value"/>
+    <PARAM name="bcolor" type="value"/>
+    <PARAM name="bgpath" type="file"/>
+    <PARAM name="fadespeed" type="value" />
+    <PARAM name="show" type="value" />    
+    <PARAM name="item_" type="value" />
+    <PARAM name="type_" type="value" />
+    <PARAM name="xpos_" type="value" />
+    <PARAM name="width_" type="value" />
+    <PARAM name="xpos2_" type="value" />
+    <PARAM name="ypos_" type="value" />
+    <PARAM name="height_" type="value" />
+    <PARAM name="ypos2_" type="value" />
+    <PARAM name="anchorleft_" type="value" />
+    <PARAM name="anchorwidth_" type="value" />
+    <PARAM name="anchorright_" type="value" />
+    <PARAM name="anchortop_" type="value" />
+    <PARAM name="anchorheight_" type="value" />
+    <PARAM name="anchorbottom_" type="value" />
+    <PARAM name="usetheme_" type="value" />
+    <PARAM name="themeref_" type="value" />
+    <PARAM name="scroll_" type="value" />
+    <PARAM name="text_" type="value" />
+    <PARAM name="fontname_" type="value" />
+    <PARAM name="fontsize_" type="value" />
+    <PARAM name="fontcolor_" type="value" />
+    <PARAM name="fontflags_" type="value" />
+    <PARAM name="halign_" type="value" />
+    <PARAM name="valign_" type="value" />
+    <PARAM name="multiline_" type="value" />
+    <PARAM name="preset_" type="value" />
+    <PARAM name="states_" type="value" />
+    <PARAM name="value_" type="value" />
+    <PARAM name="minval_" type="value" />
+    <PARAM name="maxval_" type="value" />
+    <PARAM name="interval_" type="value" />
+    <PARAM name="nbdec_" type="value" />
+    <PARAM name="selectvalues_" type="value" />
+    <PARAM name="defpos_" type="value" />
+    <PARAM name="checkinit_" type="value" />
+    <PARAM name="path_" type="file" />
+    <PARAM name="resizeflag_" type="value" />
+    <PARAM name="nbframes_" type="value" />
+    <PARAM name="nbfps_" type="value" />
+    <PARAM name="cursorwidth_" type="value" />
+    <PARAM name="textpos_" type="value" />
+    <PARAM name="ignoreclick_" type="value" />
+    <PARAM name="nbrow_" type="value"/>
+    <PARAM name="nbcol_" type="value"/>  
+    <PARAM name="xmargin_" type="value" />
+    <PARAM name="ymargin_" type="value" />
+    <PARAM name="cellcolor_" type="value" />
+    <PARAM name="border_" type="value" />
+    <PARAM name="bordercolor_" type="value" />
+    <PARAM name="data_" type="value" />
+    <PARAM name="colwidths_" type="value" />
+  </EDITOR>
+  <CLIENT minstance="true">
+    <SCRIPT path="./ccustominterface.pkg" />
+    <ACTION name="Show" />
+    <ACTION name="Hide" />
+    <ACTION name="Reset" />
+    <ACTION name="Reset element" />
+    <EVENT name="Shown" />
+    <EVENT name="Hidden" />
+  </CLIENT>
+</PLUGIN>

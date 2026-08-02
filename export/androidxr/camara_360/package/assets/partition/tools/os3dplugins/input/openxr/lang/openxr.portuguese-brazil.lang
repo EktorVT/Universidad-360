@@ -1,0 +1,66 @@
+LANGUAGE portuguese-Brazil
+LANGCODE pt-br
+OS3DOPENXR_DESC Suporte de auriculares OpenXR e controladores para realidade virtual
+OS3DOPENXR_HELP http://www.openspace3d.com/documentation/en/plugits/input/openxr.html
+OS3DOPENXR_0001 Objetos do controlador
+OS3DOPENXR_0002 Minimizar / Restaurar
+OS3DOPENXR_0003 Controlador esquerdo
+OS3DOPENXR_0004 Controlador direito
+OS3DOPENXR_0005 Textura da câmera
+OS3DOPENXR_0006 Aplicar câmera na textura
+OS3DOPENXR_0007 Nome do objeto
+OS3DOPENXR_0008 Nome do material
+OS3DOPENXR_0009 Técnica do material
+OS3DOPENXR_0010 Passe de técnica
+OS3DOPENXR_0011 Passar a textura
+OS3DOPENXR_0012 Configuração da posição / tamanho da câmera
+OS3DOPENXR_0013 Mostrar em segundo plano
+OS3DOPENXR_0014 Pos X
+OS3DOPENXR_0015 Offset
+OS3DOPENXR_0016 Pos Y
+OS3DOPENXR_0017 Largura
+OS3DOPENXR_0018 Altura
+OS3DOPENXR_0019 Alinhado à esquerda
+OS3DOPENXR_0020 Alinhamento do centro
+OS3DOPENXR_0021 Alinhar à direita
+OS3DOPENXR_0022 Alinhamento superior
+OS3DOPENXR_0023 Alinhamento inferior
+OS3DOPENXR_0024 Configurações da câmera
+OS3DOPENXR_0025 Opacidade
+OS3DOPENXR_0026 Ativar câmera
+OS3DOPENXR_0027 Mostrar a câmera no começo
+OS3DOPENXR_0028 Detectar marcadores de realidade aumentada
+OS3DOPENXR_0029 Configurações variadas
+OS3DOPENXR_0030 Conecte-se no início
+OS3DOPENXR_0031 Mostrar raio
+OS3DOPENXR_0032 Ignore a física do controlador
+OS3DOPENXR_0033 Modo de teleporte
+OS3DOPENXR_0034 Controlador de teleporte
+OS3DOPENXR_0035 Nenhum
+OS3DOPENXR_0036 Apenas polegar
+OS3DOPENXR_0037 Polegar + gatilho
+OS3DOPENXR_0038 Ambos
+OS3DOPENXR_0039 Esquerda
+OS3DOPENXR_0040 Certo
+OS3DOPENXR_0041 Offset de posição
+OS3DOPENXR_0042 Offset de orientação
+OS3DOPENXR_0043 Configurações dos rastreadores
+OS3DOPENXR_0044 Novo
+OS3DOPENXR_0045 Renomear
+OS3DOPENXR_0046 Eliminar
+OS3DOPENXR_0047 Nome do rastreador
+OS3DOPENXR_0048 Nome do objeto
+OS3DOPENXR_0049 Configurações do raio
+OS3DOPENXR_0050 Clique automático com base na distância
+OS3DOPENXR_0051 Distância de clique automático
+OS3DOPENXR_0052 Fonte de raio esquerdo
+OS3DOPENXR_0053 Fonte de raio direito
+OS3DOPENXR_0054 Nunca
+OS3DOPENXR_0055 Sempre
+OS3DOPENXR_0056 Apenas sobre interfaces
+OS3DOPENXR_0057 Ativar raio
+OS3DOPENXR_0058 Renderização reduzida
+OS3DOPENXR_0059 Ativar rastreamento manual quando compatível
+OS3DOPENXR_0060 Ativar passagem quando compatível
+OS3DOPENXR_0061 Use a posição inicial da escala da sala
+OS3DOPENXR_0062 Cor do raio

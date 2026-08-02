@@ -1,0 +1,6 @@
+LANGUAGE italian
+LANGCODE it
+OS3DTUNNEL_DESC Trasmette gli inputs a tutte le istanze "tunnel" che hanno lo stesso nome
+OS3DTUNNEL_HELP http://www.openspace3d.com/documentation/en/plugits/misc/inputtunnelplugit.html
+OS3DTUNNEL_0001 Invia l'evento solo agli altri plugit con istanze "tunnel" 
+OS3DTUNNEL_0002 Nome del tunnel

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<PLUGIN name="sequence" version="1.0" type="misc">
+  <DESCRIPTION loc="OS3DSEQUENCE_DESC">Sequencely send out events</DESCRIPTION>
+  <HELP loc="OS3DSEQUENCE_HELP">http://www.openspace3d.com/documentation/fr/plugits/misc/sequenceplugit.html</HELP>
+  <RESOURCE />
+  <EDITOR>
+    <SCRIPT path="./esequence.pkg" />
+    <PARAM name="nb" type="value" />
+    <PARAM name="loop" type="value" />
+  </EDITOR>
+  <CLIENT minstance="true">
+    <SCRIPT path="./csequence.pkg" />
+    <ACTION name="Input" />
+    <ACTION name="Input revert" />
+    <ACTION name="Reset" />
+  </CLIENT>
+</PLUGIN>

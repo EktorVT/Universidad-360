@@ -1,0 +1,65 @@
+LANGUAGE french
+OS3DOPENXR_DESC Support des casques et controlleurs compatibles OpenXR pour la réalité virtuelle
+OS3DOPENXR_HELP http://www.openspace3d.com/documentation/fr/plugits/input/openxr.html
+OS3DOPENXR_0001 Objets des controlleurs
+OS3DOPENXR_0002 Minimiser / restaurer
+OS3DOPENXR_0003 Controlleur gauche
+OS3DOPENXR_0004 Controlleur droite
+OS3DOPENXR_0005 Configuration du matériau de la caméra
+OS3DOPENXR_0006 Appliquer la camera sur une texture
+OS3DOPENXR_0007 Nom de l'objet
+OS3DOPENXR_0008 Nom du matériau
+OS3DOPENXR_0009 Technique
+OS3DOPENXR_0010 Passe
+OS3DOPENXR_0011 Texture
+OS3DOPENXR_0012 Réglage de la taille / position de la caméra
+OS3DOPENXR_0013 Afficher en arrière-plan
+OS3DOPENXR_0014 Position X
+OS3DOPENXR_0015 Décalage
+OS3DOPENXR_0016 Position Y
+OS3DOPENXR_0017 Hauteur
+OS3DOPENXR_0018 Largeur
+OS3DOPENXR_0019 Aligné à gauche
+OS3DOPENXR_0020 Aligné au centre
+OS3DOPENXR_0021 Aligné à droite
+OS3DOPENXR_0022 Aligné en haut
+OS3DOPENXR_0023 Aligné en bas
+OS3DOPENXR_0024 Réglages de la caméra
+OS3DOPENXR_0025 Opacité
+OS3DOPENXR_0026 Activer la camera
+OS3DOPENXR_0027 Afficher au démarrage
+OS3DOPENXR_0028 Détecter les marqueurs de réalité augmentée
+OS3DOPENXR_0029 Réglages divers
+OS3DOPENXR_0030 Connecter au démarrage
+OS3DOPENXR_0031 Afficher le rayon
+OS3DOPENXR_0032 Ignorer la physique des controlleurs
+OS3DOPENXR_0033 Mode de téléportation
+OS3DOPENXR_0034 Mannette de téléportation
+OS3DOPENXR_0035 Aucun
+OS3DOPENXR_0036 Pouce seulement
+OS3DOPENXR_0037 Pouce + gachette
+OS3DOPENXR_0038 Les deux
+OS3DOPENXR_0039 Gauche
+OS3DOPENXR_0040 Droite
+OS3DOPENXR_0041 Décalage de position
+OS3DOPENXR_0042 Décalage de rotation
+OS3DOPENXR_0043 Paramètres des trackers
+OS3DOPENXR_0044 Nouveau
+OS3DOPENXR_0045 Renommer
+OS3DOPENXR_0046 Supprimer
+OS3DOPENXR_0047 Nom du tracker
+OS3DOPENXR_0048 Nom de l'objet
+OS3DOPENXR_0049 Réglages du rayon
+OS3DOPENXR_0050 Clic automatique en fonction de la distance
+OS3DOPENXR_0051 Distance du clic automatique
+OS3DOPENXR_0052 Source du rayon gauche
+OS3DOPENXR_0053 Source du rayon droite
+OS3DOPENXR_0054 Jamais
+OS3DOPENXR_0055 Toujours
+OS3DOPENXR_0056 Sur les interfaces seulement
+OS3DOPENXR_0057 Activer le rayon
+OS3DOPENXR_0058 Réduction du rendu
+OS3DOPENXR_0059 Activer le suivi des mains lorsque cela est supporté
+OS3DOPENXR_0060 Activer le mode "passthrough" lorsque cela est supporté
+OS3DOPENXR_0061 Utiliser la position initiale de l'échelle de la pièce
+OS3DOPENXR_0062 Couleur du rayon

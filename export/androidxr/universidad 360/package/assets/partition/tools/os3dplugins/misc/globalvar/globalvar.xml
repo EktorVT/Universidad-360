@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<PLUGIN name="global var" version="1.0" type="misc">
+  <DESCRIPTION loc="OS3DGLOBALVAR_DESC">Stock a value in global using a variable name</DESCRIPTION>
+  <HELP loc="OS3DGLOBALVAR_HELP">http://www.openspace3d.com/documentation/fr/plugits/misc/globalvarplugit.html</HELP>
+  <RESOURCE></RESOURCE>
+  <EDITOR>
+    <SCRIPT path="./eglobalvar.pkg" />
+    <PARAM name="value" type="value" />
+    <PARAM name="type" type="value" />
+    <PARAM name="name" type="value" />
+  </EDITOR>
+  <CLIENT minstance="true">
+    <SCRIPT path="./cglobalvar.pkg" />
+    <ACTION name="Increment">
+      <ENUM value="int" />
+      <ENUM value="float" />
+      <ENUM value="1" />
+      <ENUM value="0.1" />
+    </ACTION>
+    <ACTION name="Decrement">
+      <ENUM value="int" />
+      <ENUM value="float" />
+      <ENUM value="1" />
+      <ENUM value="0.1" />
+    </ACTION>
+    <ACTION name="Concat">
+      <ENUM value="int" />
+      <ENUM value="float" />
+      <ENUM value="text" />
+    </ACTION>
+    <ACTION name="SetValue">
+      <ENUM value="int" />
+      <ENUM value="float" />
+      <ENUM value="text" />
+    </ACTION>
+    <ACTION name="GetValue" />
+    <ACTION name="GetLine">
+      <ENUM value="int line number" />
+      <ENUM value="1" />
+    </ACTION>
+    <EVENT name="Value" />
+    <EVENT name="Modified" />
+  </CLIENT>
+</PLUGIN>

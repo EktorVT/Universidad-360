@@ -1,0 +1,5 @@
+LANGUAGE russian
+LANGCODE ru
+OS3DINPUTRELAY_DESC Реле вклада в один и тот же номер вывода
+OS3DINPUTRELAY_HELP http://www.openspace3d.com/documentation/en/plugits/MISC/inputrelayplugit.html
+OS3DINPUTRELAY_0002 Количество входных

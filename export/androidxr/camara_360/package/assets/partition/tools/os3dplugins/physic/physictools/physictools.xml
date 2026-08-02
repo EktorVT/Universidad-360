@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<PLUGIN name="Physic tools" version="1.0" type="physics">
+  <DESCRIPTION loc="OS3DPHYSICTOOLS_DESC">Tools for physic body</DESCRIPTION>
+  <HELP loc="OS3DPHYSICTOOLS_HELP">http://www.openspace3d.com/documentation/fr/plugits/physics/phytoolsplugit.html</HELP>
+  <RESOURCE></RESOURCE>
+  <EDITOR>
+    <SCRIPT path="./ephysictools.pkg" />
+    <PARAM name="object" type="node" />
+    <PARAM name="mode" type="value" />
+    <PARAM name="upjoint" type="value" />
+    <PARAM name="autofreeze" type="value" />
+    <PARAM name="cancelgravity" type="value" />
+  </EDITOR>
+  <CLIENT minstance="true">
+    <SCRIPT path="./cphysictools.pkg" />
+    <ACTION name="Set velocity">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0" />
+    </ACTION>
+    <ACTION name="Add velocity">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0" />
+    </ACTION>
+    <ACTION name="Set omega">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0" />
+    </ACTION>
+    <ACTION name="Set torque">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0" />
+    </ACTION>
+    <ACTION name="Add torque">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0" />
+    </ACTION>
+    <ACTION name="Set force">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0" />
+    </ACTION>
+    <ACTION name="Add force">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0" />
+    </ACTION>
+    <ACTION name="Set constant force">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0" />
+    </ACTION>
+    <ACTION name="Add constant force">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0" />
+    </ACTION>
+    <ACTION name="Set constant torque">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0" />
+    </ACTION>
+    <ACTION name="Add constant torque">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0" />
+    </ACTION>
+    <ACTION name="Add impulse">
+      <ENUM value="x y z" />
+      <ENUM value="0 1 0" />
+    </ACTION>
+    <ACTION name="Reset body">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0" />
+    </ACTION>
+    <ACTION name="Set gravity state">
+      <ENUM value="Enable" />
+      <ENUM value="Disable" />
+      <ENUM value="0" />
+      <ENUM value="1" />
+    </ACTION>
+    <ACTION name="Reset world" />
+    <ACTION name="Set world enable">
+      <ENUM value="Enable" />
+      <ENUM value="Disable" />
+      <ENUM value="0" />
+      <ENUM value="1" />
+    </ACTION>
+    <ACTION name="Set world gravity">
+      <ENUM value="x y z" />
+      <ENUM value="0 -9.81 0" />
+    </ACTION>
+    <ACTION name="Set enable">
+      <ENUM value="Enable" />
+      <ENUM value="Disable" />
+      <ENUM value="0" />
+      <ENUM value="1" />
+    </ACTION>
+    <ACTION name="Set fluid">
+      <ENUM value="Enable" />
+      <ENUM value="Disable" />
+      <ENUM value="0" />
+      <ENUM value="1" />
+    </ACTION>
+    <ACTION name="Set fluid volume ratio">
+      <ENUM value="float" />
+      <ENUM value="0.9" />
+    </ACTION>
+    <ACTION name="Set mass">
+      <ENUM value="float" />
+      <ENUM value="10.5" />
+    </ACTION>
+    <ACTION name="Set auto freeze">
+      <ENUM value="Enable" />
+      <ENUM value="Disable" />
+      <ENUM value="0" />
+      <ENUM value="1" />
+    </ACTION>
+    <ACTION name="Apply on object">
+      <ENUM value="object name" />
+    </ACTION>
+    <ACTION name="Set object">
+      <ENUM value="object name%0Areset previous" />
+      <ENUM value="object%0A0" />
+    </ACTION>
+    <ACTION name="Enable up joint" />
+    <ACTION name="Disable up joint" />
+    <EVENT name="Has motion" />
+    <EVENT name="Has no motion" />
+    <EVENT name="Velocity" />
+    <EVENT name="Omega" />
+    <EVENT name="Ray intersect in"/>
+    <EVENT name="Ray intersect out"/>
+    <EVENT name="Contact" />
+    <EVENT name="Overlap started" />
+    <EVENT name="Overlap stopped" />
+    <EVENT name="Object setted" />
+    <EVENT name="Grabed" />
+    <EVENT name="Ungrabed" />
+    <EVENT name="Impulse hit" />
+  </CLIENT>
+</PLUGIN>

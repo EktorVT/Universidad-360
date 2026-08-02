@@ -1,0 +1,18 @@
+LANGUAGE spanish
+LANGCODE es
+OS3DCHANGETEXTURE_DESC Change a material texture
+OS3DCHANGETEXTURE_HELP http://www.openspace3d.com/documentation/en/plugits/material/changetextureplugit.html
+OS3DCHANGETEXTURE_0001 Apply on start
+OS3DCHANGETEXTURE_0002 Bitmap path
+OS3DCHANGETEXTURE_0003 Error
+OS3DCHANGETEXTURE_0004 File setting
+OS3DCHANGETEXTURE_0005 Material name
+OS3DCHANGETEXTURE_0006 Material setting
+OS3DCHANGETEXTURE_0007 Material technique
+OS3DCHANGETEXTURE_0008 Minimize / Restore
+OS3DCHANGETEXTURE_0009 Misc setting
+OS3DCHANGETEXTURE_0010 Object name
+OS3DCHANGETEXTURE_0011 Pass texture
+OS3DCHANGETEXTURE_0012 Technique pass
+OS3DCHANGETEXTURE_0013 Url
+OS3DCHANGETEXTURE_0014 Your file have to be in a scol partition.

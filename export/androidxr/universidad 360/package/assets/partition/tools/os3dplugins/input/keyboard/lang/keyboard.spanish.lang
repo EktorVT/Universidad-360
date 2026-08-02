@@ -1,0 +1,7 @@
+LANGUAGE spanish
+LANGCODE es
+OS3DKEYBOARD_DESC Manage keyboard keys
+OS3DKEYBOARD_HELP http://www.openspace3d.com/documentation/en/plugits/input/keyboardplugit.html
+OS3DKEYBOARD_0002 Key :
+OS3DKEYBOARD_0003 Mode :
+OS3DKEYBOARD_0004 No repeat on key down

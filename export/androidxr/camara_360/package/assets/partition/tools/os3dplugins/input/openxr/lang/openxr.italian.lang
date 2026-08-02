@@ -1,0 +1,66 @@
+LANGUAGE italian
+LANGCODE it
+OS3DOPENXR_DESC Supporto di OpenXR Headset e controllori per la realtà virtuale
+OS3DOPENXR_HELP http://www.openspace3d.com/documentation/en/plugits/input/openxr.html
+OS3DOPENXR_0001 Oggetti del controller
+OS3DOPENXR_0002 Riduci a icona / Ripristina
+OS3DOPENXR_0003 Controllore sinistro
+OS3DOPENXR_0004 Controllore destro
+OS3DOPENXR_0005 Struttura della telecamera
+OS3DOPENXR_0006 Applicare la telecamera sulla texture
+OS3DOPENXR_0007 Nome dell'oggetto
+OS3DOPENXR_0008 Nome del materiale
+OS3DOPENXR_0009 Tecnica del materiale
+OS3DOPENXR_0010 Tecnica pass
+OS3DOPENXR_0011 Passa la texture
+OS3DOPENXR_0012 Impostazione posizione / dimensione macchina fotografica
+OS3DOPENXR_0013 Mostra nello sfondo
+OS3DOPENXR_0014 Pos X
+OS3DOPENXR_0015 Compensare
+OS3DOPENXR_0016 Pos Y
+OS3DOPENXR_0017 Larghezza
+OS3DOPENXR_0018 Altezza
+OS3DOPENXR_0019 Allineamento sinistro
+OS3DOPENXR_0020 Allineamento del centro
+OS3DOPENXR_0021 Allineamento destro
+OS3DOPENXR_0022 Allineamento superiore
+OS3DOPENXR_0023 Allineare in basso
+OS3DOPENXR_0024 Impostazioni della fotocamera
+OS3DOPENXR_0025 Opacità
+OS3DOPENXR_0026 Abilita la fotocamera
+OS3DOPENXR_0027 Mostra la macchina fotografica all'avvio
+OS3DOPENXR_0028 Scopri i marcatori di realtà aumentati
+OS3DOPENXR_0029 Impostazioni diverse
+OS3DOPENXR_0030 Connetti all'avvio
+OS3DOPENXR_0031 Mostra raggio
+OS3DOPENXR_0032 Ignora la fisica del controller
+OS3DOPENXR_0033 Modalità di teletrasporto
+OS3DOPENXR_0034 Controller di teletrasporto
+OS3DOPENXR_0035 Nessuna
+OS3DOPENXR_0036 Solo pollice
+OS3DOPENXR_0037 Pollice + grilletto
+OS3DOPENXR_0038 Tutti e due
+OS3DOPENXR_0039 Sinistra
+OS3DOPENXR_0040 Destra
+OS3DOPENXR_0041 Offset della posizione
+OS3DOPENXR_0042 Offset di orientamento
+OS3DOPENXR_0043 Impostazioni dei tracker
+OS3DOPENXR_0044 Novità
+OS3DOPENXR_0045 Rinomina
+OS3DOPENXR_0046 Elimina
+OS3DOPENXR_0047 Nome del tracker
+OS3DOPENXR_0048 Nome dell'oggetto
+OS3DOPENXR_0049 Impostazioni del raggio
+OS3DOPENXR_0050 Click automatico basato sulla distanza
+OS3DOPENXR_0051 Distanza clic automatico
+OS3DOPENXR_0052 Sorgente del raggio sinistro
+OS3DOPENXR_0053 Sorgente del raggio destro
+OS3DOPENXR_0054 Mai
+OS3DOPENXR_0055 Sempre
+OS3DOPENXR_0056 Solo su interfacce
+OS3DOPENXR_0057 Abilita raggio
+OS3DOPENXR_0058 Rendering ridotto
+OS3DOPENXR_0059 Abilita il rilevamento delle mani se supportato
+OS3DOPENXR_0060 Abilita passthrough quando supportato
+OS3DOPENXR_0061 Usa la posizione iniziale della scala della stanza
+OS3DOPENXR_0062 Colore del raggio

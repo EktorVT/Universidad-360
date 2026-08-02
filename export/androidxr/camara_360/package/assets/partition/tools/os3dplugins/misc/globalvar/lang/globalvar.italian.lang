@@ -1,0 +1,7 @@
+LANGUAGE italian
+LANGCODE it
+OS3DGLOBALVAR_DESC Immagazzina un valore globale utilizzando un nome variabile
+OS3DGLOBALVAR_HELP http://www.openspace3d.com/documentation/en/plugits/misc/globalvarplugit.html
+OS3DGLOBALVAR_0001 Tipo di dati
+OS3DGLOBALVAR_0006 Valore
+OS3DGLOBALVAR_0007 Nome della variabile

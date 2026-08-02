@@ -1,0 +1,7 @@
+LANGUAGE portuguese-Brazil
+LANGCODE pt-br
+OS3DGLOBALVAR_DESC Mantém um valor total baseado no nome da variável definida
+OS3DGLOBALVAR_HELP http://www.openspace3d.com/documentation/en/plugits/misc/globalvarplugit.html
+OS3DGLOBALVAR_0001 Tipo de dados
+OS3DGLOBALVAR_0006 Valor
+OS3DGLOBALVAR_0007 Nome da variável

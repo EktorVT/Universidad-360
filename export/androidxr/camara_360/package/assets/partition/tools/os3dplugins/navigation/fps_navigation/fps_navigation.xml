@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<PLUGIN name="FPS like controller" version="1.0" type="navigation">
+  <DESCRIPTION loc="OS3DFPS_NAVIGATION_DESC">First Person Shooter like controller</DESCRIPTION>
+  <HELP loc="OS3DFPS_NAVIGATION_HELP">http://www.openspace3d.com/documentation/fr/plugits/navigation/fpsviewplugit.html</HELP>
+  <RESOURCE>
+    <FILE path="./medias/climb.ogg" />
+    <FILE path="./medias/hit.ogg" />
+    <FILE path="./medias/jump.ogg" />
+    <FILE path="./medias/step_default.ogg" />
+    <FILE path="./medias/step_metal.ogg" />
+    <FILE path="./res/avbase.material" />
+    <FILE path="./res/avbase.mesh" />
+  </RESOURCE>
+  <EDITOR>
+    <SCRIPT path="./efps_navigation.pkg" />
+    <PARAM name="wspeed" type="value" />
+    <PARAM name="rspeed" type="value" />
+    <PARAM name="cameraheight" type="value" />
+    <PARAM name="jumpforce" type="value" />
+    <PARAM name="shiftmode" type="value" />
+    <PARAM name="maxlookup" type="value" />
+    <PARAM name="maxlookdown" type="value" />
+    <PARAM name="mass" type="value" />
+    <PARAM name="fovy" type="value" />
+    <PARAM name="nclip" type="value" />
+    <PARAM name="fclip" type="value" />
+    <PARAM name="posx" type="value" />
+    <PARAM name="posy" type="value" />
+    <PARAM name="posz" type="value" />
+    <PARAM name="angx" type="value" />
+    <PARAM name="angy" type="value" />
+    <PARAM name="angz" type="value" />
+    <PARAM name="hidemouse" type="value" />
+    <PARAM name="flymode" type="value" />
+    <PARAM name="enable" type="value" />
+    <PARAM name="disabledefcontrol" type="value" />
+    <PARAM name="feetpos" type="value" />
+    <PARAM name="freehead" type="value" />
+    <PARAM name="mat_" type="value" />
+    <PARAM name="snd_" type="file" />
+    <PARAM name="sndjump" type="file" />
+    <PARAM name="sndhit" type="file" />
+    <PARAM name="sndslide" type="file" />
+    <PARAM name="attached" type="node" />
+  </EDITOR>
+  <CLIENT minstance="false">
+    <SCRIPT path="./cfps_navigation.pkg" />
+    <ACTION name="Control">
+      <ENUM value="x y z%0Aax ay az" />
+      <ENUM value="0 0 1%0A0 0.5 0" />
+    </ACTION>
+    <ACTION name="Set position">
+      <ENUM value="x y z%0Aax ay az" />
+      <ENUM value="0 1.5 0%0A0 90 0" />
+    </ACTION>
+    <ACTION name="Set angle limit">
+      <ENUM value="x1 x2" />
+      <ENUM value="-45 70" />
+    </ACTION>
+    <ACTION name="Jump" />
+    <ACTION name="Shift key" />
+    <ACTION name="Ctrl key" />
+    <ACTION name="Set walk speed" />
+    <ACTION name="Set run speed" />
+    <ACTION name="Active camera" />
+    <ACTION name="Deactivate camera" />
+    <ACTION name="Enable control" />
+    <ACTION name="Disable control" />
+    <ACTION name="Set camera FOV">
+      <ENUM value="angle" />
+      <ENUM value="45" />
+      <ENUM value="60" />
+    </ACTION>
+    <ACTION name="Set camera focal length" />
+    <ACTION name="Set camera clipping">
+      <ENUM value="nearclip farclip" />
+      <ENUM value="0.1 500.0" />
+    </ACTION>
+    <ACTION name="Rotate view">
+      <ENUM value="angle" />
+      <ENUM value="45" />
+      <ENUM value="-45" />
+    </ACTION>
+    <ACTION name="Translate view">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0.5" />
+      <ENUM value="-0.5 0 0" />
+    </ACTION>
+    <ACTION name="Look at object">
+      <ENUM value="object name" />
+    </ACTION>
+    <ACTION name="Look at position">
+      <ENUM value="x y z" />
+      <ENUM value="0 0 0.5" />
+      <ENUM value="-0.5 0 0" />
+    </ACTION>
+    <ACTION name="Enable fly mode" />
+    <ACTION name="Disable fly mode" />
+    <ACTION name="Enable keyboard" />
+    <ACTION name="Disable keyboard" />
+    <ACTION name="Enable default inputs" />
+    <ACTION name="Disable default inputs" />
+    <ACTION name="Set player mass" />
+    <ACTION name="Get position" />
+    
+	  <ACTION name="Attach to object">
+      <ENUM value="object name" />
+    </ACTION>
+    <EVENT name="Feet position" />
+    <EVENT name="Head position" />
+    <EVENT name="Hip position" />
+    <EVENT name="Idle" />
+    <EVENT name="Falling" />
+    <EVENT name="Jumping" />
+    <EVENT name="Walking" />
+    <EVENT name="Running" />
+    <EVENT name="Climbing" />
+    <EVENT name="Sliding" />
+    <EVENT name="Position" />
+    <EVENT name="Hit velocity" />
+    <EVENT name="Head out of range" />
+    <EVENT name="Head in range" />
+  </CLIENT>
+</PLUGIN>

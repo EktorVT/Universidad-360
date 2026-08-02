@@ -1,0 +1,16 @@
+LANGUAGE portuguese-Brazil
+LANGCODE pt-br
+OS3DOBJECTPOSITION_DESC Definir a posição e l 'orientação d' um objeto
+OS3DOBJECTPOSITION_HELP http://www.openspace3d.com/documentation/en/plugits/object/objpositionplugit.html
+OS3DOBJECTPOSITION_0001 Ângulo X
+OS3DOBJECTPOSITION_0002 Ângulo Y
+OS3DOBJECTPOSITION_0003 Ângulo Z
+OS3DOBJECTPOSITION_0006 Minimizar / restaurar
+OS3DOBJECTPOSITION_0007 Nome do l' objeto
+OS3DOBJECTPOSITION_0008 Parâmetro de l' objeto
+OS3DOBJECTPOSITION_0009 Escolha a posição do l' objeto
+OS3DOBJECTPOSITION_0010 Posição X
+OS3DOBJECTPOSITION_0011 Posição Y
+OS3DOBJECTPOSITION_0012 Posição Z
+OS3DOBJECTPOSITION_0013 Posição l' objeto na inicialização
+OS3DOBJECTPOSITION_0014 Utilização de coordenadas locais

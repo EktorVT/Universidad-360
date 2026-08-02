@@ -1,0 +1,19 @@
+
+material panorama_panorama.0010
+{
+	technique panorama_panorama.0010_technique
+	{
+		pass panorama_panorama.0010_standard
+		{
+			lighting off
+			cull_hardware none
+
+			texture_unit diffuse
+			{
+				texture "proyectos/panorama 360/auditorio.jpg" 11
+			}
+		}
+
+	}
+
+}

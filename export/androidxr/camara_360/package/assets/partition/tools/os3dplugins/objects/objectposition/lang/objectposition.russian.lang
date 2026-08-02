@@ -1,0 +1,16 @@
+LANGUAGE russian
+LANGCODE ru
+OS3DOBJECTPOSITION_DESC Задать положение объекта / ориентация
+OS3DOBJECTPOSITION_HELP http://www.openspace3d.com/documentation/en/plugits/object/objpositionplugit.html
+OS3DOBJECTPOSITION_0001 Угол X
+OS3DOBJECTPOSITION_0002 Угол Y
+OS3DOBJECTPOSITION_0003 Угол Z
+OS3DOBJECTPOSITION_0006 Свернуть / восстановить
+OS3DOBJECTPOSITION_0007 Имя объекта
+OS3DOBJECTPOSITION_0008 Настройка объектов
+OS3DOBJECTPOSITION_0009 Выберите позицию из объекта
+OS3DOBJECTPOSITION_0010 Позиция X
+OS3DOBJECTPOSITION_0011 Позиция Y
+OS3DOBJECTPOSITION_0012 Позиция Z
+OS3DOBJECTPOSITION_0013 Установить позицию на старте
+OS3DOBJECTPOSITION_0014 Использовать местные координаты

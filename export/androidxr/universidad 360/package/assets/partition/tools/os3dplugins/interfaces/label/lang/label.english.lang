@@ -1,0 +1,37 @@
+LANGUAGE English
+OS3DLABEL_DESC A label to attach a text to an object
+OS3DLABEL_HELP http://www.openspace3d.com/documentation/en/plugits/interface/labelplugit.html
+OS3DLABEL_0001 Parent object
+OS3DLABEL_0002 Text content
+OS3DLABEL_0003 Max width
+OS3DLABEL_0004 Font color
+OS3DLABEL_0005 Show on init
+OS3DLABEL_0006 Point color
+OS3DLABEL_0007 Font size
+OS3DLABEL_0008 Text background color
+OS3DLABEL_0009 X offset
+OS3DLABEL_0010 Y offset
+OS3DLABEL_0011 Position settings
+OS3DLABEL_0012 Text settings
+OS3DLABEL_0013 Minimize / Restore
+OS3DLABEL_0014 Horizontal align
+OS3DLABEL_0015 Vertical align
+OS3DLABEL_0016 Left align
+OS3DLABEL_0017 Center align
+OS3DLABEL_0018 Right align
+OS3DLABEL_0019 Justified
+OS3DLABEL_0020 Top align
+OS3DLABEL_0021 Bottom align
+OS3DLABEL_0022 Misc settings
+OS3DLABEL_0023 Show point
+OS3DLABEL_0024 Max dist. for const. size
+OS3DLABEL_0025 Always show on top
+OS3DLABEL_0026 Constant size on screen
+OS3DLABEL_0027 Scale
+OS3DLABEL_0028 Point settings
+OS3DLABEL_0029 Show / Hide label with point
+OS3DLABEL_0030 No
+OS3DLABEL_0031 On click
+OS3DLABEL_0032 On double click
+OS3DLABEL_0033 On hover
+OS3DLABEL_0034 Visibility distance

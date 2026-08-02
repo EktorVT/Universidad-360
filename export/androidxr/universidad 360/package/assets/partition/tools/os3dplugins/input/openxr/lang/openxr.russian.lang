@@ -1,0 +1,66 @@
+LANGUAGE russian
+LANGCODE ru
+OS3DOPENXR_DESC Поддержка гарнитуры OpenXR и контроллеров для виртуальной реальности
+OS3DOPENXR_HELP http://www.openspace3d.com/documentation/en/plugits/input/openxr.html
+OS3DOPENXR_0001 Объекты контроллера
+OS3DOPENXR_0002 Свернуть / Восстановить
+OS3DOPENXR_0003 Левый контроллер
+OS3DOPENXR_0004 Правый контроллер
+OS3DOPENXR_0005 Текстура камеры
+OS3DOPENXR_0006 Применить камеру по тексту
+OS3DOPENXR_0007 Название объекта
+OS3DOPENXR_0008 Название материала
+OS3DOPENXR_0009 Техника мат-ла
+OS3DOPENXR_0010 Проход техники
+OS3DOPENXR_0011 Пропустить текстуру
+OS3DOPENXR_0012 Настройка положения / разм
+OS3DOPENXR_0013 Показать в фоновом режиме
+OS3DOPENXR_0014 Позиция X
+OS3DOPENXR_0015 отступ
+OS3DOPENXR_0016 Позиция Y
+OS3DOPENXR_0017 Ширина
+OS3DOPENXR_0018 Высота
+OS3DOPENXR_0019 Слева
+OS3DOPENXR_0020 По центру
+OS3DOPENXR_0021 Справа
+OS3DOPENXR_0022 Верхнее выравнивание
+OS3DOPENXR_0023 Нижнее выравнивание
+OS3DOPENXR_0024 Настройки камеры
+OS3DOPENXR_0025 Прозрачность
+OS3DOPENXR_0026 Включить камеру
+OS3DOPENXR_0027 Показывать камеру при запуске
+OS3DOPENXR_0028 Обнаружение маркеров AR
+OS3DOPENXR_0029 Разное
+OS3DOPENXR_0030 Подключиться при запуске
+OS3DOPENXR_0031 Показывать луч
+OS3DOPENXR_0032 Игнорировать физику контроллера
+OS3DOPENXR_0033 Режим телепортации
+OS3DOPENXR_0034 Телепорт контроллер
+OS3DOPENXR_0035 Никто
+OS3DOPENXR_0036 Только большой палец
+OS3DOPENXR_0037 Большой палец + триггер
+OS3DOPENXR_0038 И то и другое
+OS3DOPENXR_0039 Оставил
+OS3DOPENXR_0040 Правильно
+OS3DOPENXR_0041 Смещение положения
+OS3DOPENXR_0042 Смещение ориентации
+OS3DOPENXR_0043 Настройки трекеров
+OS3DOPENXR_0044 Новый
+OS3DOPENXR_0045 Переименовать
+OS3DOPENXR_0046 Удалить
+OS3DOPENXR_0047 Имя трекера
+OS3DOPENXR_0048 Наименование объекта
+OS3DOPENXR_0049 Настройки радиуса
+OS3DOPENXR_0050 Автоматический щелчок на основе расстояния
+OS3DOPENXR_0051 Автоматическое расстояние нажатия
+OS3DOPENXR_0052 Источник левого луча
+OS3DOPENXR_0053 Источник правого луча
+OS3DOPENXR_0054 Никогда
+OS3DOPENXR_0055 Всегда
+OS3DOPENXR_0056 Только через интерфейсы
+OS3DOPENXR_0057 Включить луч
+OS3DOPENXR_0058 Уменьшенный рендеринг
+OS3DOPENXR_0059 Включить отслеживание рук, если поддерживается
+OS3DOPENXR_0060 Включить сквозную передачу, если поддерживается
+OS3DOPENXR_0061 Использовать начальное положение шкалы помещения
+OS3DOPENXR_0062 Цвет луча

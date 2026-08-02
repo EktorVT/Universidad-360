@@ -1,0 +1,66 @@
+LANGUAGE chinese
+LANGCODE zh
+OS3DOPENXR_DESC Support of OpenXR compatible Headset and controllers for virtual reality
+OS3DOPENXR_HELP http://www.openspace3d.com/documentation/en/plugits/input/openxr.html
+OS3DOPENXR_0001 控制器对象
+OS3DOPENXR_0002 最小化/恢复
+OS3DOPENXR_0003 左控制器
+OS3DOPENXR_0004 右控制器
+OS3DOPENXR_0005 相机纹理
+OS3DOPENXR_0006 将相机应用于纹理
+OS3DOPENXR_0007 对象名称
+OS3DOPENXR_0008 材料名称
+OS3DOPENXR_0009 材料技术
+OS3DOPENXR_0010 技术通过
+OS3DOPENXR_0011 通过纹理
+OS3DOPENXR_0012 相机位置/尺寸设置
+OS3DOPENXR_0013 在背景中显示
+OS3DOPENXR_0014 Pos X
+OS3DOPENXR_0015 抵消
+OS3DOPENXR_0016 Pos Y
+OS3DOPENXR_0017 宽度
+OS3DOPENXR_0018 高度
+OS3DOPENXR_0019 左对齐
+OS3DOPENXR_0020 中心对齐
+OS3DOPENXR_0021 右对齐
+OS3DOPENXR_0022 顶部对齐
+OS3DOPENXR_0023 底部对齐
+OS3DOPENXR_0024 相机设置
+OS3DOPENXR_0025 不透明度
+OS3DOPENXR_0026 启用相机
+OS3DOPENXR_0027 开始显示相机
+OS3DOPENXR_0028 检测增强现实标记
+OS3DOPENXR_0029 其他设置
+OS3DOPENXR_0030 开始连接
+OS3DOPENXR_0031 Show ray
+OS3DOPENXR_0032 Ignore controller physics
+OS3DOPENXR_0033 Teleport mode
+OS3DOPENXR_0034 Teleport controller
+OS3DOPENXR_0035 None
+OS3DOPENXR_0036 Thumb only
+OS3DOPENXR_0037 Thumb + trigger
+OS3DOPENXR_0038 Both
+OS3DOPENXR_0039 Left
+OS3DOPENXR_0040 Right
+OS3DOPENXR_0041 Position offset
+OS3DOPENXR_0042 Orientation offset
+OS3DOPENXR_0043 Trackers settings
+OS3DOPENXR_0044 New
+OS3DOPENXR_0045 Rename
+OS3DOPENXR_0046 Delete
+OS3DOPENXR_0047 Tracker name
+OS3DOPENXR_0048 Object name
+OS3DOPENXR_0049 Ray settings
+OS3DOPENXR_0050 Auto click on distance
+OS3DOPENXR_0051 Auto click distance
+OS3DOPENXR_0052 Left ray source
+OS3DOPENXR_0053 Right ray source
+OS3DOPENXR_0054 Never
+OS3DOPENXR_0055 Always
+OS3DOPENXR_0056 Over interfaces only
+OS3DOPENXR_0057 Enable ray
+OS3DOPENXR_0058 Reduced rendering
+OS3DOPENXR_0059 Enable hand tracking when supported
+OS3DOPENXR_0060 Enable passthrough when supported
+OS3DOPENXR_0061 Use room scale initial position
+OS3DOPENXR_0062 Ray color

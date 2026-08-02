@@ -1,0 +1,4 @@
+LANGUAGE russian
+LANGCODE ru
+OS3DONINIT_DESC Запустить событие, когда весь код приложения загружается
+OS3DONINIT_HELP http://www.openspace3d.com/documentation/en/plugits/MISC/oninitplugit.html

@@ -1,0 +1,7 @@
+LANGUAGE portuguese-Brazil
+LANGCODE pt-br
+OS3DKEYBOARD_DESC Gestão das teclas do teclado
+OS3DKEYBOARD_HELP http://www.openspace3d.com/documentation/en/plugits/input/keyboardplugit.html
+OS3DKEYBOARD_0002 Chave:
+OS3DKEYBOARD_0003 Modalidade:
+OS3DKEYBOARD_0004 Sem repetição da chave

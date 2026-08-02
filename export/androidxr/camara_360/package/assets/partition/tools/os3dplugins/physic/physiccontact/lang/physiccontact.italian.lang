@@ -1,0 +1,12 @@
+LANGUAGE italian
+LANGCODE it
+OS3DPHYSICCONTACT_DESC Definisce il comportamento fisico dei materiali quando collidono e genera eventi
+OS3DPHYSICCONTACT_HELP http://www.openspace3d.com/documentation/en/plugits/physics/phycontactplugit.html
+OS3DPHYSICCONTACT_0001 Urtabilità
+OS3DPHYSICCONTACT_0002 Elasticità
+OS3DPHYSICCONTACT_0003 Primo nome fisico del materiale
+OS3DPHYSICCONTACT_0004 Attrito cinetico
+OS3DPHYSICCONTACT_0005 Secondo nome fisico del materiale
+OS3DPHYSICCONTACT_0006 Morbidezza
+OS3DPHYSICCONTACT_0007 Attrito statico
+OS3DPHYSICCONTACT_0008 Spessore

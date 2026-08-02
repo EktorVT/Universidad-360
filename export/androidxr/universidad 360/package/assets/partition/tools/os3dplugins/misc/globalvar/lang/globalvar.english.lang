@@ -1,0 +1,6 @@
+LANGUAGE English
+OS3DGLOBALVAR_DESC Stock a value in global using a variable name
+OS3DGLOBALVAR_HELP http://www.openspace3d.com/documentation/en/plugits/misc/globalvarplugit.html
+OS3DGLOBALVAR_0001 Data type
+OS3DGLOBALVAR_0006 Value
+OS3DGLOBALVAR_0007 Variable name

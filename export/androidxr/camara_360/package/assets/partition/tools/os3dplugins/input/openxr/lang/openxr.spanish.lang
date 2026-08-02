@@ -1,0 +1,66 @@
+LANGUAGE spanish
+LANGCODE es
+OS3DOPENXR_DESC Support of OpenXR compatible Headset and controllers for virtual reality
+OS3DOPENXR_HELP http://www.openspace3d.com/documentation/en/plugits/input/openxr.html
+OS3DOPENXR_0001 Controller objects
+OS3DOPENXR_0002 Minimize / Restore
+OS3DOPENXR_0003 Left controller
+OS3DOPENXR_0004 Right controller
+OS3DOPENXR_0005 Camera texture
+OS3DOPENXR_0006 Apply camera on texture
+OS3DOPENXR_0007 Object name
+OS3DOPENXR_0008 Material name
+OS3DOPENXR_0009 Material technique
+OS3DOPENXR_0010 Technique pass
+OS3DOPENXR_0011 Pass texture
+OS3DOPENXR_0012 Camera position / size setting
+OS3DOPENXR_0013 Show in background
+OS3DOPENXR_0014 Pos X
+OS3DOPENXR_0015 Offset
+OS3DOPENXR_0016 Pos Y
+OS3DOPENXR_0017 Width
+OS3DOPENXR_0018 Height
+OS3DOPENXR_0019 Left align
+OS3DOPENXR_0020 Center align
+OS3DOPENXR_0021 Right align
+OS3DOPENXR_0022 Top align
+OS3DOPENXR_0023 Bottom align
+OS3DOPENXR_0024 Camera settings
+OS3DOPENXR_0025 Opacity
+OS3DOPENXR_0026 Enable camera
+OS3DOPENXR_0027 Show camera on start
+OS3DOPENXR_0028 Detect augmented reality markers
+OS3DOPENXR_0029 Misc settings
+OS3DOPENXR_0030 Connect on start
+OS3DOPENXR_0031 Show ray
+OS3DOPENXR_0032 Ignore controller physics
+OS3DOPENXR_0033 Teleport mode
+OS3DOPENXR_0034 Teleport controller
+OS3DOPENXR_0035 None
+OS3DOPENXR_0036 Thumb only
+OS3DOPENXR_0037 Thumb + trigger
+OS3DOPENXR_0038 Both
+OS3DOPENXR_0039 Left
+OS3DOPENXR_0040 Right
+OS3DOPENXR_0041 Position offset
+OS3DOPENXR_0042 Orientation offset
+OS3DOPENXR_0043 Trackers settings
+OS3DOPENXR_0044 New
+OS3DOPENXR_0045 Rename
+OS3DOPENXR_0046 Delete
+OS3DOPENXR_0047 Tracker name
+OS3DOPENXR_0048 Object name
+OS3DOPENXR_0049 Ray settings
+OS3DOPENXR_0050 Auto click on distance
+OS3DOPENXR_0051 Auto click distance
+OS3DOPENXR_0052 Left ray source
+OS3DOPENXR_0053 Right ray source
+OS3DOPENXR_0054 Never
+OS3DOPENXR_0055 Always
+OS3DOPENXR_0056 Over interfaces only
+OS3DOPENXR_0057 Enable ray
+OS3DOPENXR_0058 Reduced rendering
+OS3DOPENXR_0059 Habilitar seguimiento manual cuando sea compatible
+OS3DOPENXR_0060 Habilitar transferencia cuando sea compatible
+OS3DOPENXR_0061 Use room scale initial position
+OS3DOPENXR_0062 Ray color

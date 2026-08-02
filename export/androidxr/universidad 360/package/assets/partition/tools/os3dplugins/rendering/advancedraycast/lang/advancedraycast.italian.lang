@@ -1,0 +1,9 @@
+LANGUAGE italian
+LANGCODE it
+OS3DADVRAYCAST_DESC Change the mouse picking method for the scene
+OS3DADVRAYCAST_HELP http://www.openspace3d.com/documentation/en/plugits/rendering/advraycastplugit.html
+OS3DADVRAYCAST_0001 Abilitazione all'avvio
+OS3DADVRAYCAST_0002 Modalità Raycast
+OS3DADVRAYCAST_0003 Modalità veloce
+OS3DADVRAYCAST_0004 Modalità limitata
+OS3DADVRAYCAST_0005 Modalità precisa

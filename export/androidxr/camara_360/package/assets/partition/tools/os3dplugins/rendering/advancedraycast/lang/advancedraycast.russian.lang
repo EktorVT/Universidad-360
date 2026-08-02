@@ -1,0 +1,9 @@
+LANGUAGE russian
+LANGCODE ru
+OS3DADVRAYCAST_DESC »зменение способа выбора мышью дл€ сцены
+OS3DADVRAYCAST_HELP http://www.openspace3d.com/documentation/en/plugits/rendering/advraycastplugit.html
+OS3DADVRAYCAST_0001 ¬ключить при старте
+OS3DADVRAYCAST_0002 Режим Raycast
+OS3DADVRAYCAST_0003 Быстрый режим
+OS3DADVRAYCAST_0004 Ограниченный режим
+OS3DADVRAYCAST_0005 Точный режим

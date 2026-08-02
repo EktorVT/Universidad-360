@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<PLUGIN name="Label" version="1.0" type="interface">
+  <DESCRIPTION loc="OS3DLABEL_DESC">A label to attach a text to an object</DESCRIPTION>
+  <HELP loc="OS3DLABEL_HELP">http://www.openspace3d.com/documentation/fr/plugits/interface/labelplugit.html</HELP>
+  <EDITOR>
+    <SCRIPT path="./elabel.pkg" />
+    <PARAM name="object" type="node" />
+    <PARAM name="maxwidth" type="value" />
+    <PARAM name="xoffset" type="value" />
+    <PARAM name="yoffset" type="value" />
+    <PARAM name="scale" type="value" />
+    <PARAM name="text" type="value" />
+    <PARAM name="fontsize" type="value" />
+    <PARAM name="fontcolor" type="value" />
+    <PARAM name="backgroundcolor" type="value" />
+    <PARAM name="fonttype" type="value" />
+    <PARAM name="maxwidth" type="value" />
+    <PARAM name="horalign" type="value" />
+    <PARAM name="pointclick" type="value" />
+    <PARAM name="pointcolor" type="value" />
+    <PARAM name="point" type="value" />
+    <PARAM name="autoscale" type="value" />
+    <PARAM name="maxautoscaledist" type="value" />
+    <PARAM name="showontop" type="value" />
+    <PARAM name="init" type="value" />
+  </EDITOR>
+  <CLIENT minstance="true">
+    <SCRIPT path="./clabel.pkg" />
+    <ACTION name="Set object" />
+    <ACTION name="Set offset">
+      <ENUM value="x y" />
+      <ENUM value="x%25+y%25" />
+      <ENUM value="10 10" />
+      <ENUM value="50%25+50%25" />
+    </ACTION>
+    <ACTION name="Set text" />
+    <ACTION name="Set max width" />
+    <ACTION name="Show label" />
+    <ACTION name="Hide label" />
+    <ACTION name="Show point" />
+    <ACTION name="Hide point" />
+    <EVENT name="Shown" />
+    <EVENT name="Hidden" />
+  </CLIENT>
+</PLUGIN>

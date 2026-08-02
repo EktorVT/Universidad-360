@@ -1,0 +1,37 @@
+LANGUAGE spanish
+LANGCODE es
+OS3DPICTURE_DESC Display a local or web picture
+OS3DPICTURE_HELP http://www.openspace3d.com/documentation/en/plugits/media/pictureplugit.html
+OS3DPICTURE_0001 Apply on texture
+OS3DPICTURE_0002 Bitmap path
+OS3DPICTURE_0003 Bottom align
+OS3DPICTURE_0004 Center align
+OS3DPICTURE_0005 Error
+OS3DPICTURE_0006 File setting
+OS3DPICTURE_0007 Height
+OS3DPICTURE_0008 Left align
+OS3DPICTURE_0009 Material name
+OS3DPICTURE_0010 Material setting
+OS3DPICTURE_0011 Material technique
+OS3DPICTURE_0012 Minimize / Restore
+OS3DPICTURE_0013 Misc setting
+OS3DPICTURE_0014 Object name
+OS3DPICTURE_0015 Offset
+OS3DPICTURE_0016 Opacity
+OS3DPICTURE_0017 Pass texture
+OS3DPICTURE_0018 Pos X
+OS3DPICTURE_0019 Pos Y
+OS3DPICTURE_0020 Position / Size setting
+OS3DPICTURE_0021 Right align
+OS3DPICTURE_0022 Show / Hide transition (ms)
+OS3DPICTURE_0023 Show in background
+OS3DPICTURE_0024 Show on start
+OS3DPICTURE_0025 Technique pass
+OS3DPICTURE_0026 Top align
+OS3DPICTURE_0027 Transparency
+OS3DPICTURE_0028 Url
+OS3DPICTURE_0029 Width
+OS3DPICTURE_0030 Your file have to be in a scol partition.
+OS3DPICTURE_0031 Initial Z order
+OS3DPICTURE_0032 Preserve aspect ratio
+OS3DPICTURE_0033 Reference for aspect ratio

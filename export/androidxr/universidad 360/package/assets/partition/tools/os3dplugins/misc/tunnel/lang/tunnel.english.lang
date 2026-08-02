@@ -1,0 +1,5 @@
+LANGUAGE English
+OS3DTUNNEL_DESC Relay inputs to all the tunnel instances with the same name
+OS3DTUNNEL_HELP http://www.openspace3d.com/documentation/en/plugits/misc/inputtunnelplugit.html
+OS3DTUNNEL_0001 Dispatch the event only on other tunnel plugit instances
+OS3DTUNNEL_0002 Tunnel name

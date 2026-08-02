@@ -1,0 +1,52 @@
+LANGUAGE portuguese-Brazil
+LANGCODE pt-br
+OS3DFPS_NAVIGATION_DESC Controlador de navegação tipo primeira pessoa FPS
+OS3DFPS_NAVIGATION_HELP http://www.openspace3d.com/documentation/en/plugits/navigation/fpsviewplugit.html
+OS3DFPS_NAVIGATION_0001 Ativar a câmera para começar
+OS3DFPS_NAVIGATION_0002 Adicionar
+OS3DFPS_NAVIGATION_0003 Câmera FOV
+OS3DFPS_NAVIGATION_0004 Distância máxima
+OS3DFPS_NAVIGATION_0005 Altura da câmara
+OS3DFPS_NAVIGATION_0006 Curta distância
+OS3DFPS_NAVIGATION_0007 Configuração da câmera
+OS3DFPS_NAVIGATION_0012 Desabilitar as entradas de comando padrão
+OS3DFPS_NAVIGATION_0013 Permitir o controle de inicialização
+OS3DFPS_NAVIGATION_0014 Ativar a mosca no modo de inicialização
+OS3DFPS_NAVIGATION_0015 Erro
+OS3DFPS_NAVIGATION_0018 Ocultar o cursor do mouse
+OS3DFPS_NAVIGATION_0019 Choque
+OS3DFPS_NAVIGATION_0021 Ângulo inicial X
+OS3DFPS_NAVIGATION_0022 Ângulo inicial Y
+OS3DFPS_NAVIGATION_0023 Ângulo inicial Z
+OS3DFPS_NAVIGATION_0024 Posição inicial X
+OS3DFPS_NAVIGATION_0025 Posição inicial Y
+OS3DFPS_NAVIGATION_0026 Posição inicial Z
+OS3DFPS_NAVIGATION_0027 Força de salto
+OS3DFPS_NAVIGATION_0028 Salto
+OS3DFPS_NAVIGATION_0030 Max girando para baixo
+OS3DFPS_NAVIGATION_0031 Rotação Max acima
+OS3DFPS_NAVIGATION_0032 Minimizar / restaurar
+OS3DFPS_NAVIGATION_0033 Várias configurações
+OS3DFPS_NAVIGATION_0036 Material de física
+OS3DFPS_NAVIGATION_0037 Escolha a posição do l' objeto
+OS3DFPS_NAVIGATION_0038 Massa de jogador
+OS3DFPS_NAVIGATION_0039 Configurações do player
+OS3DFPS_NAVIGATION_0040 Ajuste de posição
+OS3DFPS_NAVIGATION_0041 Ray se cruzam em
+OS3DFPS_NAVIGATION_0042 Ray se cruzam na
+OS3DFPS_NAVIGATION_0043 Excluir
+OS3DFPS_NAVIGATION_0044 Velocidade de corrida
+OS3DFPS_NAVIGATION_0046 Definir
+OS3DFPS_NAVIGATION_0047 Tecla Shift para andar (executado por padrão)
+OS3DFPS_NAVIGATION_0048 Deslizamento
+OS3DFPS_NAVIGATION_0050 Sons
+OS3DFPS_NAVIGATION_0051 Não o seu
+OS3DFPS_NAVIGATION_0052 Ungrabed
+OS3DFPS_NAVIGATION_0053 Use o teclado de controle
+OS3DFPS_NAVIGATION_0054 Parece anda pelo material físico
+OS3DFPS_NAVIGATION_0055 Velocidade de caminhada
+OS3DFPS_NAVIGATION_0056 Mercado
+OS3DFPS_NAVIGATION_0057 Seu arquivo deve estar em uma pontuação de scol.
+OS3DFPS_NAVIGATION_0058 Exibir a posição dos pés
+OS3DFPS_NAVIGATION_0059 Permitir que a VR separe a cabeça da colisão
+OS3DFPS_NAVIGATION_0060 Link para um objeto pai

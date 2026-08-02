@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<PLUGIN name="fps control" version="1.0" type="rendering">
+  <DESCRIPTION loc="OS3DFPSCONTROL_DESC">Control the frame rate for automatic customization</DESCRIPTION>
+  <HELP loc="OS3DFPSCONTROL_HELP">http://www.openspace3d.com/documentation/fr/plugits/rendering/fpscontrolplugit.html</HELP>
+  <RESOURCE/>
+  <EDITOR>
+    <SCRIPT path="./efpscontrol.pkg" />
+    <PARAM name="minfps" type="value" />
+    <PARAM name="maxlag" type="value" />
+  </EDITOR>
+  <CLIENT minstance="false">
+    <SCRIPT path="./cfpscontrol.pkg" />
+    <ACTION name="Set minimum FPS">
+      <ENUM value="int" />
+      <ENUM value="50" />
+    </ACTION>
+    <ACTION name="Reset" />
+    <EVENT name="Low FPS detected" />
+    <EVENT name="FPS" />
+    <EVENT name="Polygon count" />
+    <EVENT name="Batch count" />
+  </CLIENT>
+</PLUGIN>

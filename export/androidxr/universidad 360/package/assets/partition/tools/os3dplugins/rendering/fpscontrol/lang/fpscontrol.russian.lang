@@ -1,0 +1,7 @@
+LANGUAGE russian
+LANGCODE ru
+OS3DFPSCONTROL_DESC Контроль частоты кадров и его настройка
+OS3DFPSCONTROL_HELP http://www.openspace3d.com/documentation/en/plugits/rendering/fpscontrolplugit.html
+OS3DFPSCONTROL_0016 Макс. длительность низкого FPS (ms)
+OS3DFPSCONTROL_0017 Автоматически уменьшить разрешение на низких FPS
+OS3DFPSCONTROL_0018 Минимальный FPS

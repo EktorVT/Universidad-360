@@ -1,0 +1,241 @@
+
+material vrct__bodylambert4SG
+{
+	technique vrct__bodylambert4SG_technique
+	{
+		pass vrct__bodylambert4SG_standard
+		{
+			specular 1 1 1 0 76.5
+
+			texture_unit vrct__bodylambert4SG_Diffuse#0
+			{
+				texture_alias vrct__bodylambert4SG_Diffuse#0
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_texture.png 11
+			}
+
+			texture_unit vrct__bodylambert4SG_Specular#1
+			{
+				texture_alias vrct__bodylambert4SG_Specular#1
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_spec.png 11
+			}
+		}
+
+	}
+
+}
+
+material vrct_blue_logo
+{
+	technique vrct_blue_logo_technique
+	{
+		pass vrct_blue_logo_standard
+		{
+			ambient 0 0.176471 0.505882 1
+			diffuse 0 0.176471 0.505882 1
+			specular 0 0 0 0.27 25.5
+			emissive 0 0.176471 0.505882 1
+		}
+
+	}
+
+}
+
+material vrct__l_griplambert4SG
+{
+	technique vrct__l_griplambert4SG_technique
+	{
+		pass vrct__l_griplambert4SG_standard
+		{
+			specular 1 1 1 0 76.5
+
+			texture_unit vrct__l_griplambert4SG_Diffuse#0
+			{
+				texture_alias vrct__l_griplambert4SG_Diffuse#0
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_texture.png 11
+			}
+
+			texture_unit vrct__l_griplambert4SG_Specular#1
+			{
+				texture_alias vrct__l_griplambert4SG_Specular#1
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_spec.png 11
+			}
+		}
+
+	}
+
+}
+
+material vrct__ledlambert4SG
+{
+	technique vrct__ledlambert4SG_technique
+	{
+		pass vrct__ledlambert4SG_standard
+		{
+			specular 1 1 1 0 76.5
+
+			texture_unit vrct__ledlambert4SG_Diffuse#0
+			{
+				texture_alias vrct__ledlambert4SG_Diffuse#0
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_texture.png 11
+			}
+
+			texture_unit vrct__ledlambert4SG_Specular#1
+			{
+				texture_alias vrct__ledlambert4SG_Specular#1
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_spec.png 11
+			}
+		}
+
+	}
+
+}
+
+material vrct__buttonlambert4SG
+{
+	technique vrct__buttonlambert4SG_technique
+	{
+		pass vrct__buttonlambert4SG_standard
+		{
+			specular 1 1 1 0 76.5
+
+			texture_unit vrct__buttonlambert4SG_Diffuse#0
+			{
+				texture_alias vrct__buttonlambert4SG_Diffuse#0
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_texture.png 11
+			}
+
+			texture_unit vrct__buttonlambert4SG_Specular#1
+			{
+				texture_alias vrct__buttonlambert4SG_Specular#1
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_spec.png 11
+			}
+		}
+
+	}
+
+}
+
+material vrct__r_griplambert4SG
+{
+	technique vrct__r_griplambert4SG_technique
+	{
+		pass vrct__r_griplambert4SG_standard
+		{
+			specular 1 1 1 0 76.5
+
+			texture_unit vrct__r_griplambert4SG_Diffuse#0
+			{
+				texture_alias vrct__r_griplambert4SG_Diffuse#0
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_texture.png 11
+			}
+
+			texture_unit vrct__r_griplambert4SG_Specular#1
+			{
+				texture_alias vrct__r_griplambert4SG_Specular#1
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_spec.png 11
+			}
+		}
+
+	}
+
+}
+
+material vrct__sys_buttonlambert4SG
+{
+	technique vrct__sys_buttonlambert4SG_technique
+	{
+		pass vrct__sys_buttonlambert4SG_standard
+		{
+			specular 1 1 1 0 76.5
+
+			texture_unit vrct__sys_buttonlambert4SG_Diffuse#0
+			{
+				texture_alias vrct__sys_buttonlambert4SG_Diffuse#0
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_texture.png 11
+			}
+
+			texture_unit vrct__sys_buttonlambert4SG_Specular#1
+			{
+				texture_alias vrct__sys_buttonlambert4SG_Specular#1
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_spec.png 11
+			}
+		}
+
+	}
+
+}
+
+material vrct__trackpad_touchlambert4SG
+{
+	technique vrct__trackpad_touchlambert4SG_technique
+	{
+		pass vrct__trackpad_touchlambert4SG_standard
+		{
+			specular 1 1 1 0 76.5
+
+			texture_unit vrct__trackpad_touchlambert4SG_Diffuse#0
+			{
+				texture_alias vrct__trackpad_touchlambert4SG_Diffuse#0
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_texture.png 11
+			}
+
+			texture_unit vrct__trackpad_touchlambert4SG_Specular#1
+			{
+				texture_alias vrct__trackpad_touchlambert4SG_Specular#1
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_spec.png 11
+			}
+		}
+
+	}
+
+}
+
+material vrct__trackpadlambert4SG
+{
+	technique vrct__trackpadlambert4SG_technique
+	{
+		pass vrct__trackpadlambert4SG_standard
+		{
+			specular 1 1 1 0 76.5
+
+			texture_unit vrct__trackpadlambert4SG_Diffuse#0
+			{
+				texture_alias vrct__trackpadlambert4SG_Diffuse#0
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_texture.png 11
+			}
+
+			texture_unit vrct__trackpadlambert4SG_Specular#1
+			{
+				texture_alias vrct__trackpadlambert4SG_Specular#1
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_spec.png 11
+			}
+		}
+
+	}
+
+}
+
+material vrct__triggerlambert4SG
+{
+	technique vrct__triggerlambert4SG_technique
+	{
+		pass vrct__triggerlambert4SG_standard
+		{
+			specular 1 1 1 0 76.5
+
+			texture_unit vrct__triggerlambert4SG_Diffuse#0
+			{
+				texture_alias vrct__triggerlambert4SG_Diffuse#0
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_texture.png 11
+			}
+
+			texture_unit vrct__triggerlambert4SG_Specular#1
+			{
+				texture_alias vrct__triggerlambert4SG_Specular#1
+				texture assets/templates/vr/vr_controllers/controllers/bitmap/vrct_onepointfive_spec.png 11
+			}
+		}
+
+	}
+
+}

@@ -1,0 +1,9 @@
+LANGUAGE portuguese-Brazil
+LANGCODE pt-br
+OS3DPHYSICTOOLS_DESC Gerenciamento de objeto físico
+OS3DPHYSICTOOLS_HELP http://www.openspace3d.com/documentation/en/plugits/physics/phytoolsplugit.html
+OS3DPHYSICTOOLS_0001 Cancelar gravidade na l' objeto
+OS3DPHYSICTOOLS_0004 Enable-congela automático
+OS3DPHYSICTOOLS_0005 Nome do l' objeto
+OS3DPHYSICTOOLS_0006 Restrição em Y
+OS3DPHYSICTOOLS_0007 Utilização de coordenadas locais

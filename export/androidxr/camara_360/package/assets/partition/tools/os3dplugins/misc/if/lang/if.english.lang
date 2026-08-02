@@ -1,0 +1,9 @@
+LANGUAGE English
+OS3DIF_DESC Compare two values (if logic)
+OS3DIF_HELP http://www.openspace3d.com/documentation/en/plugits/misc/ifplugit.html
+OS3DIF_0001 Data type
+OS3DIF_0002 Float
+OS3DIF_0003 Hexa
+OS3DIF_0004 Int
+OS3DIF_0005 String
+OS3DIF_0006 Value

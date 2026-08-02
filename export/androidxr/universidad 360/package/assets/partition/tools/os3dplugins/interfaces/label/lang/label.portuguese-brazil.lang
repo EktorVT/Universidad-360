@@ -1,0 +1,38 @@
+LANGUAGE portuguese-Brazil
+LANGCODE pt-br
+OS3DLABEL_DESC Um rótulo para anexar um texto a um objeto
+OS3DLABEL_HELP http://www.openspace3d.com/documentation/en/plugits/interface/labelplugit.html
+OS3DLABEL_0001 Objeto principal
+OS3DLABEL_0002 Conteúdo de texto
+OS3DLABEL_0003 Largura máxima
+OS3DLABEL_0004 Cor da fonte
+OS3DLABEL_0005 Mostrar na inicialização
+OS3DLABEL_0006 Cor do ponto
+OS3DLABEL_0007 Tamanho da fonte
+OS3DLABEL_0008 Cor de fundo do texto
+OS3DLABEL_0009 X offset
+OS3DLABEL_0010 Y offset
+OS3DLABEL_0011 Configurações de posição
+OS3DLABEL_0012 Configurações de texto
+OS3DLABEL_0013 Minimizar / Restaurar
+OS3DLABEL_0014 Alinhamento horizontal
+OS3DLABEL_0015 Alinhamento vertical
+OS3DLABEL_0016 Alinhamento à esquerda
+OS3DLABEL_0017 Alinhamento do centro
+OS3DLABEL_0018 Alinhamento direito
+OS3DLABEL_0019 Justificado
+OS3DLABEL_0020 Alinhamento superior
+OS3DLABEL_0021 Alinhamento inferior
+OS3DLABEL_0022 Configurações variadas
+OS3DLABEL_0023 Mostrar ponto
+OS3DLABEL_0024 Dist. máx para tamanho const.
+OS3DLABEL_0025 Sempre mostre no topo
+OS3DLABEL_0026 Tamanho constante na tela
+OS3DLABEL_0027 Escala
+OS3DLABEL_0028 Configurações de ponto
+OS3DLABEL_0029 Mostrar / Ocultar rótulo com ponto
+OS3DLABEL_0030 Não
+OS3DLABEL_0031 No clique
+OS3DLABEL_0032 Com um duplo clique
+OS3DLABEL_0033 No pairar
+OS3DLABEL_0034 Distância de visibilidade

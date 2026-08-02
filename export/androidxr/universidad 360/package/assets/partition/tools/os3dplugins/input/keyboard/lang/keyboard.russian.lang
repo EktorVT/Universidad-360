@@ -1,0 +1,7 @@
+LANGUAGE russian
+LANGCODE ru
+OS3DKEYBOARD_DESC Управление клавишами клавиатуры
+OS3DKEYBOARD_HELP http://www.openspace3d.com/documentation/en/plugits/input/keyboardplugit.html
+OS3DKEYBOARD_0002 Книпка(и):
+OS3DKEYBOARD_0003 Режим:
+OS3DKEYBOARD_0004 Не повторять нажатие

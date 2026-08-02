@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<PLUGIN name="if" version="1.0" type="misc">
+  <DESCRIPTION loc="OS3DIF_DESC">Execute a If test between two values</DESCRIPTION>
+  <HELP loc="OS3DIF_HELP">http://www.openspace3d.com/documentation/fr/plugits/misc/ifplugit.html</HELP>
+  <RESOURCE></RESOURCE>
+  <EDITOR>
+    <SCRIPT path="./eif.pkg" />
+    <PARAM name="value" type="value" />
+    <PARAM name="type" type="value" />
+  </EDITOR>
+  <CLIENT minstance="true">
+    <SCRIPT path="./cif.pkg" />
+    <ACTION name="Equal">
+      <ENUM value="int" />
+      <ENUM value="float" />
+      <ENUM value="text" />
+    </ACTION>
+    <ACTION name="Superior">
+      <ENUM value="int" />
+      <ENUM value="float" />
+      <ENUM value="text" />
+    </ACTION>
+    <ACTION name="SuperiorOrEqual">
+      <ENUM value="int" />
+      <ENUM value="float" />
+      <ENUM value="text" />
+    </ACTION>
+    <ACTION name="Inferior">
+      <ENUM value="int" />
+      <ENUM value="float" />
+      <ENUM value="text" />
+    </ACTION>
+    <ACTION name="InferiorOrEqual">
+      <ENUM value="int" />
+      <ENUM value="float" />
+      <ENUM value="text" />
+    </ACTION>
+    <ACTION name="Different">
+      <ENUM value="int" />
+      <ENUM value="float" />
+      <ENUM value="text" />
+    </ACTION>
+    <ACTION name="Set value">
+      <ENUM value="int" />
+      <ENUM value="float" />
+      <ENUM value="text" />
+    </ACTION>
+    <EVENT name="True" />
+    <EVENT name="False" />
+  </CLIENT>
+</PLUGIN>

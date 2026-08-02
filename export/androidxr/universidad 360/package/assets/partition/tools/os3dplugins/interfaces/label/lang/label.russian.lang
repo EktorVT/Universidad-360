@@ -1,0 +1,38 @@
+LANGUAGE russian
+LANGCODE ru
+OS3DLABEL_DESC Метка для прикрепления текста к объекту
+OS3DLABEL_HELP http://www.openspace3d.com/documentation/en/plugits/interface/labelplugit.html
+OS3DLABEL_0001 Родительский объект
+OS3DLABEL_0002 Текстовое содержимое
+OS3DLABEL_0003 Максимальная ширина
+OS3DLABEL_0004 Цвет шрифта
+OS3DLABEL_0005 Показать на init
+OS3DLABEL_0006 Цвет точки
+OS3DLABEL_0007 Размер шрифта
+OS3DLABEL_0008 Цвет фона текста
+OS3DLABEL_0009 X смещение
+OS3DLABEL_0010 Y смещение
+OS3DLABEL_0011 Настройки позиции
+OS3DLABEL_0012 Настройки текста
+OS3DLABEL_0013 Свернуть или Восстановить
+OS3DLABEL_0014 Горизонтальное выравнивание
+OS3DLABEL_0015 Вертикальное выравнивание
+OS3DLABEL_0016 Левое выравнивание
+OS3DLABEL_0017 Выравнивание по центру
+OS3DLABEL_0018 Правильное выравнивание
+OS3DLABEL_0019 Обоснованные
+OS3DLABEL_0020 Верхнее выравнивание
+OS3DLABEL_0021 Нижнее выравнивание
+OS3DLABEL_0022 Различные настройки
+OS3DLABEL_0023 Показать точку
+OS3DLABEL_0024 Максимальное расстояние для постоянного размера
+OS3DLABEL_0025 Всегда показывать сверху
+OS3DLABEL_0026 Постоянный размер экрана
+OS3DLABEL_0027 Масштаб
+OS3DLABEL_0028 Настройки точки
+OS3DLABEL_0029 Показать / скрыть метку с точкой
+OS3DLABEL_0030 Нет
+OS3DLABEL_0031 По щелчку
+OS3DLABEL_0032 Дважды нажмите
+OS3DLABEL_0033 При наведении
+OS3DLABEL_0034 Расстояние видимости

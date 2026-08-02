@@ -1,0 +1,6 @@
+LANGUAGE chinese
+LANGCODE zh
+OS3DTUNNEL_DESC 继电器投入到具有相同名称的所有隧道实例
+OS3DTUNNEL_HELP http://www.openspace3d.com/documentation/en/plugits/misc/inputtunnelplugit.html
+OS3DTUNNEL_0001 调度只对其他隧道 plugit 实例事件
+OS3DTUNNEL_0002 隧道名称

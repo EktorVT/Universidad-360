@@ -1,0 +1,4 @@
+LANGUAGE chinese
+LANGCODE zh
+OS3DONINIT_DESC 启动时加载整个应用程序的事件
+OS3DONINIT_HELP http://www.openspace3d.com/documentation/en/plugits/misc/oninitplugit.html

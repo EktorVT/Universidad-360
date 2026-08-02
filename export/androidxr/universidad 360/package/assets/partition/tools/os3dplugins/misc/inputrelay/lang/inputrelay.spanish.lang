@@ -1,0 +1,5 @@
+LANGUAGE spanish
+LANGCODE es
+OS3DINPUTRELAY_DESC Relay an input to the same output number
+OS3DINPUTRELAY_HELP http://www.openspace3d.com/documentation/en/plugits/misc/inputrelayplugit.html
+OS3DINPUTRELAY_0002 Number of input

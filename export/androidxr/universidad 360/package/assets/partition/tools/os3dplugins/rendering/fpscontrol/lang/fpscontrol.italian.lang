@@ -1,0 +1,7 @@
+LANGUAGE italian
+LANGCODE it
+OS3DFPSCONTROL_DESC Controlla il frame rate per una personalizzazione automatica
+OS3DFPSCONTROL_HELP http://www.openspace3d.com/documentation/en/plugits/rendering/fpscontrolplugit.html
+OS3DFPSCONTROL_0016 Durata massima degli FPS minimi (ms)
+OS3DFPSCONTROL_0017 Automaticaly reduce resolution on low FPS
+OS3DFPSCONTROL_0018 FPS minimi

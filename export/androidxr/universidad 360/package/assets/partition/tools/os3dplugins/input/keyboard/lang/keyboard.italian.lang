@@ -1,0 +1,7 @@
+LANGUAGE italian
+LANGCODE it
+OS3DKEYBOARD_DESC Gestione della tastiera
+OS3DKEYBOARD_HELP http://www.openspace3d.com/documentation/en/plugits/input/keyboardplugit.html
+OS3DKEYBOARD_0002 Chiave:
+OS3DKEYBOARD_0003 Modalità:
+OS3DKEYBOARD_0004 Nessuna ripetizione sul tasto giù

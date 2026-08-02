@@ -1,0 +1,6 @@
+LANGUAGE italian
+LANGCODE it
+OS3DSEQUENCE_DESC Invia eventi in sequenza
+OS3DSEQUENCE_HELP http://www.openspace3d.com/documentation/en/plugits/misc/sequenceplugit.html
+OS3DSEQUENCE_0001 Numero delle sequenze in uscita
+OS3DSEQUENCE_0002 Fibbia

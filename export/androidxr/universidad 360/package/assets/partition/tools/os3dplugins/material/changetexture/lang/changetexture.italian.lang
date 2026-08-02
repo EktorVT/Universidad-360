@@ -1,0 +1,18 @@
+LANGUAGE italian
+LANGCODE it
+OS3DCHANGETEXTURE_DESC Modifica una texture materiale
+OS3DCHANGETEXTURE_HELP http://www.openspace3d.com/documentation/en/plugits/material/changetextureplugit.html
+OS3DCHANGETEXTURE_0001 Applica all'avvio
+OS3DCHANGETEXTURE_0002 Percorso della bitmap
+OS3DCHANGETEXTURE_0003 Errore
+OS3DCHANGETEXTURE_0004 Impostazioni del file
+OS3DCHANGETEXTURE_0005 Nome del materiale
+OS3DCHANGETEXTURE_0006 Impostazione del materiale
+OS3DCHANGETEXTURE_0007 Tecnica del Materiale 
+OS3DCHANGETEXTURE_0008 Minimizza / Ripristina
+OS3DCHANGETEXTURE_0009 Impostazioni varie
+OS3DCHANGETEXTURE_0010 Nome dell'oggetto
+OS3DCHANGETEXTURE_0011 Scambia la texture
+OS3DCHANGETEXTURE_0012 Passaggio della tecnica
+OS3DCHANGETEXTURE_0013 URL
+OS3DCHANGETEXTURE_0014 Il file deve essere in una partizione Scol.

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<PLUGIN name="keyboard" version="1.0" type="input">
+  <DESCRIPTION loc="OS3DKEYBOARD_DESC">Manage keyboard keys</DESCRIPTION>
+  <HELP loc="OS3DKEYBOARD_HELP">http://www.openspace3d.com/documentation/fr/plugits/input/keyboardplugit.html</HELP>
+  <RESOURCE />
+  <EDITOR>
+    <SCRIPT path="./ekeyboard.pkg" />
+    <PARAM name="mode" type="value" />
+    <PARAM name="specialKey" type="value" />
+    <PARAM name="keyname" type="value" />
+    <PARAM name="norepeat" type="value" />
+  </EDITOR>
+  <CLIENT minstance="true">
+    <SCRIPT path="./ckeyboard.pkg" />
+    <ACTION name="Send key down" />
+    <ACTION name="Send key up" />
+    <EVENT name="Key down" />
+    <EVENT name="Key up" />
+  </CLIENT>
+</PLUGIN>

@@ -1,0 +1,15 @@
+defcom Cgoto=goto S;;
+defcom Csendl=sendl I S S S;;
+
+fun _connected()=
+ _on _channel Csendl [_version _versionname
+  if !strcmpi _getress "Registering" "yes" then _getress "DefaultEmail"
+  else "Anonymous" _getress "License"];;
+
+fun __open(s)= if s==nil then _closemachine else _on _masterchannel Cgoto [s];;
+
+fun _closed()=_closemachine;;
+
+fun main()=
+ _openchannel strcat _gethostbyname "www.cryo-networks.com" ":1201"
+  nil _envchannel _channel;;

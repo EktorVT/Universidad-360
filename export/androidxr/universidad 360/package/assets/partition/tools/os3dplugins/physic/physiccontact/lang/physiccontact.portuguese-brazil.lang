@@ -1,0 +1,12 @@
+LANGUAGE portuguese-Brazil
+LANGCODE pt-br
+OS3DPHYSICCONTACT_DESC Definido o comportamento d ' uma questão de física quando d' uma colisão e gera eventos
+OS3DPHYSICCONTACT_HELP http://www.openspace3d.com/documentation/en/plugits/physics/phycontactplugit.html
+OS3DPHYSICCONTACT_0001 Collidable
+OS3DPHYSICCONTACT_0002 Elasticidade
+OS3DPHYSICCONTACT_0003 Nome do material
+OS3DPHYSICCONTACT_0004 Atrito cinético
+OS3DPHYSICCONTACT_0005 Segundo nome do material
+OS3DPHYSICCONTACT_0006 Doçura
+OS3DPHYSICCONTACT_0007 Atrito estático
+OS3DPHYSICCONTACT_0008 Espessura

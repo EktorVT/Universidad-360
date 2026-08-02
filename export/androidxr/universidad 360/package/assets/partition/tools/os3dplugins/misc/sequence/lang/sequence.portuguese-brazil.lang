@@ -1,0 +1,6 @@
+LANGUAGE portuguese-Brazil
+LANGCODE pt-br
+OS3DSEQUENCE_DESC Envio de eventos de uma forma sequencial
+OS3DSEQUENCE_HELP http://www.openspace3d.com/documentation/en/plugits/misc/sequenceplugit.html
+OS3DSEQUENCE_0001 Número de saídas
+OS3DSEQUENCE_0002 Fivela

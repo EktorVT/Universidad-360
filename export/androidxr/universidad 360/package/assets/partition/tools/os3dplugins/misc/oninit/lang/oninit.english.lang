@@ -1,0 +1,3 @@
+LANGUAGE English
+OS3DONINIT_DESC Launch an event when the whole application is loaded
+OS3DONINIT_HELP http://www.openspace3d.com/documentation/en/plugits/misc/oninitplugit.html

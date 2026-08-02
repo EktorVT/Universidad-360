@@ -1,0 +1,9 @@
+LANGUAGE chinese
+LANGCODE zh
+OS3DADVRAYCAST_DESC Change the mouse picking method for the scene
+OS3DADVRAYCAST_HELP http://www.openspace3d.com/documentation/en/plugits/rendering/advraycastplugit.html
+OS3DADVRAYCAST_0001 启动时启用
+OS3DADVRAYCAST_0002 Raycast模式
+OS3DADVRAYCAST_0003 快速模式
+OS3DADVRAYCAST_0004 限制模式
+OS3DADVRAYCAST_0005 精确模式

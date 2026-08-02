@@ -1,0 +1,61 @@
+LANGUAGE italian
+LANGCODE it
+OS3DFPS_NAVIGATION_DESC Sparatutto in prima persona come controller
+OS3DFPS_NAVIGATION_HELP http://www.openspace3d.com/documentation/en/plugits/navigation/fpsviewplugit.html
+OS3DFPS_NAVIGATION_0001 Videocamera attiva all'inizializzazione
+OS3DFPS_NAVIGATION_0002 Aggiungi
+OS3DFPS_NAVIGATION_0003 Campo visivo Videocamera
+OS3DFPS_NAVIGATION_0004 Ripresa più lontana della Videocamera
+OS3DFPS_NAVIGATION_0005 Altezza della Videocamera
+OS3DFPS_NAVIGATION_0006 Ripresa più vicina della Videocamera
+OS3DFPS_NAVIGATION_0007 Impostazioni della Videocamera
+OS3DFPS_NAVIGATION_0008 Arrampicata
+OS3DFPS_NAVIGATION_0009 Contatto
+OS3DFPS_NAVIGATION_0012 Disattiva gli input di controllo predefiniti
+OS3DFPS_NAVIGATION_0013 Attiva il controllo all'inizializzazione
+OS3DFPS_NAVIGATION_0014 Abilitare la modalità volo durante l'inizializzazione
+OS3DFPS_NAVIGATION_0015 Errore
+OS3DFPS_NAVIGATION_0016 Caduta
+OS3DFPS_NAVIGATION_0017 Afferrare
+OS3DFPS_NAVIGATION_0018 Nascondi il cursore del mouse
+OS3DFPS_NAVIGATION_0019 Colpire
+OS3DFPS_NAVIGATION_0020 Fermo
+OS3DFPS_NAVIGATION_0021 Angolo iniziale X
+OS3DFPS_NAVIGATION_0022 Angolo iniziale Y
+OS3DFPS_NAVIGATION_0023 Angolo iniziale Z
+OS3DFPS_NAVIGATION_0024 Posizione iniziale X
+OS3DFPS_NAVIGATION_0025 Posizione iniziale Y
+OS3DFPS_NAVIGATION_0026 Posizione iniziale Z
+OS3DFPS_NAVIGATION_0027 Forza del salto
+OS3DFPS_NAVIGATION_0028 Salto
+OS3DFPS_NAVIGATION_0029 Saltare
+OS3DFPS_NAVIGATION_0030 Guarda giù Max 
+OS3DFPS_NAVIGATION_0031 Guarda sù Max
+OS3DFPS_NAVIGATION_0032 Minimizza / Ripristina
+OS3DFPS_NAVIGATION_0033 Impostazioni varie
+OS3DFPS_NAVIGATION_0034 Avvio Sovrapposizione 
+OS3DFPS_NAVIGATION_0035 Ferma Sovrapposizione 
+OS3DFPS_NAVIGATION_0036 Fisica del materiale
+OS3DFPS_NAVIGATION_0037 Scegli la posizione dall'oggetto
+OS3DFPS_NAVIGATION_0038 Massa del giocatore
+OS3DFPS_NAVIGATION_0039 Impostazioni del giocatore
+OS3DFPS_NAVIGATION_0040 Impostazioni della posizione
+OS3DFPS_NAVIGATION_0041 Intersezione dei raggi in
+OS3DFPS_NAVIGATION_0042 Intersezione dei raggi out
+OS3DFPS_NAVIGATION_0043 Rimuovi
+OS3DFPS_NAVIGATION_0044 Velocità di esecuzione
+OS3DFPS_NAVIGATION_0045 In esecuzione
+OS3DFPS_NAVIGATION_0046 Imposta
+OS3DFPS_NAVIGATION_0047 Tasto Shift cammina (impostazione predefinita è su corsa)
+OS3DFPS_NAVIGATION_0048 Diapositiva
+OS3DFPS_NAVIGATION_0050 Suoni
+OS3DFPS_NAVIGATION_0051 Suono dei passi
+OS3DFPS_NAVIGATION_0052 Non afferrato
+OS3DFPS_NAVIGATION_0053 Utilizza controlli tastiera
+OS3DFPS_NAVIGATION_0054 Suoni dei passi per ogni materiale
+OS3DFPS_NAVIGATION_0055 Velocità della camminata
+OS3DFPS_NAVIGATION_0056 Cammina
+OS3DFPS_NAVIGATION_0057 Il file deve essere in una partizione Scol.
+OS3DFPS_NAVIGATION_0058 Mostra la posizione dei piedi
+OS3DFPS_NAVIGATION_0059 Permettere alla VR di staccare la testa dalla collisione
+OS3DFPS_NAVIGATION_0060 Collegamento a un oggetto padre

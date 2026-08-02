@@ -1,0 +1,3 @@
+http://www.scolring.org
+http://scs.scolring.org
+scol://arkeon.dyndns.org:ArkServ

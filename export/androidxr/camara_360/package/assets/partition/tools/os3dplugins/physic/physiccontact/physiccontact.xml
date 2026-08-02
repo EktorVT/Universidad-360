@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<PLUGIN name="Physic contact" version="1.0" type="physics">
+  <DESCRIPTION loc="OS3DPHYSICCONTACT_DESC">Define a physic material behavior on coliision and generate events</DESCRIPTION>
+  <HELP loc="OS3DPHYSICCONTACT_HELP">http://www.openspace3d.com/documentation/fr/plugits/physics/phycontactplugit.html</HELP>
+  <RESOURCE></RESOURCE>
+  <EDITOR>
+    <SCRIPT path="./ephysiccontact.pkg" />
+    <PARAM name="mat1" type="value" />
+    <PARAM name="mat2" type="value" />
+    <PARAM name="elasticity" type="value" />
+    <PARAM name="staticfriction" type="value" />
+    <PARAM name="kineticfriction" type="value" />
+    <PARAM name="softness" type="value" />
+    <PARAM name="thickness" type="value" />
+    <PARAM name="collidable" type="value" />
+  </EDITOR>
+  <CLIENT minstance="true">
+    <SCRIPT path="./cphysiccontact.pkg" />
+    <ACTION name="Set collidable">
+      <ENUM value="Enable" />
+      <ENUM value="Disable" />
+      <ENUM value="0" />
+      <ENUM value="1" />
+    </ACTION>
+    <EVENT name="Contact" />
+    <EVENT name="Contact position" />
+    <EVENT name="Contact speed" />
+    <EVENTD name="Contact force" />
+    <EVENT name="Overlap started" />
+    <EVENT name="Overlap stopped" />
+  </CLIENT>
+</PLUGIN>

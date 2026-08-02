@@ -1,0 +1,8 @@
+LANGUAGE french
+OS3DADVRAYCAST_DESC Change la méthode de sélection des objets par la souris
+OS3DADVRAYCAST_HELP http://www.openspace3d.com/documentation/fr/plugits/rendering/advraycastplugit.html
+OS3DADVRAYCAST_0001 Activer au démarrage
+OS3DADVRAYCAST_0002 Mode de Raycast
+OS3DADVRAYCAST_0003 Mode rapide
+OS3DADVRAYCAST_0004 Mode limité
+OS3DADVRAYCAST_0005 Mode précis

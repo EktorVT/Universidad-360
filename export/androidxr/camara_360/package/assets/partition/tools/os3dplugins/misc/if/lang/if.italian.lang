@@ -1,0 +1,10 @@
+LANGUAGE italian
+LANGCODE it
+OS3DIF_DESC Confronta due valori (se logica)
+OS3DIF_HELP http://www.openspace3d.com/documentation/en/plugits/misc/ifplugit.html
+OS3DIF_0001 Tipo di dati
+OS3DIF_0002 Virgola mobile
+OS3DIF_0003 Esadecimale
+OS3DIF_0004 Intero
+OS3DIF_0005 Stringa
+OS3DIF_0006 Valore
