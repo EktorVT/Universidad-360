@@ -1,6 +1,0 @@
-LANGUAGE chinese
-LANGCODE zh
-OS3DSEQUENCE_DESC 宫廷大戏台和发送出的事件
-OS3DSEQUENCE_HELP http://www.openspace3d.com/documentation/en/plugits/misc/sequenceplugit.html
-OS3DSEQUENCE_0001 出序列的数目
-OS3DSEQUENCE_0002 扣

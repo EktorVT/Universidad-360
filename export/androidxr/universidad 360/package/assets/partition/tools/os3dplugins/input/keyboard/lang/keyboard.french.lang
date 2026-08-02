@@ -1,6 +1,0 @@
-LANGUAGE french
-OS3DKEYBOARD_DESC Gestion des touches du clavier
-OS3DKEYBOARD_HELP http://www.openspace3d.com/documentation/fr/plugits/input/keyboardplugit.html
-OS3DKEYBOARD_0002 Touche :
-OS3DKEYBOARD_0003 Mode :
-OS3DKEYBOARD_0004 Pas de répétition de la touche

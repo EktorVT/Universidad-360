@@ -1,6 +1,0 @@
-LANGUAGE french
-OS3DGLOBALVAR_DESC Garde une valeur globale en fonction du nom de la variable définie
-OS3DGLOBALVAR_HELP http://www.openspace3d.com/documentation/fr/plugits/misc/globalvarplugit.html
-OS3DGLOBALVAR_0001 Type de données
-OS3DGLOBALVAR_0006 Valeur
-OS3DGLOBALVAR_0007 Nom de la variable

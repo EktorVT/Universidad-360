@@ -1,7 +1,0 @@
-LANGUAGE chinese
-LANGCODE zh
-OS3DGLOBALVAR_DESC 股票在全球使用的变量名称的值
-OS3DGLOBALVAR_HELP http://www.openspace3d.com/documentation/en/plugits/misc/globalvarplugit.html
-OS3DGLOBALVAR_0001 数据类型
-OS3DGLOBALVAR_0006 价值
-OS3DGLOBALVAR_0007 变量名称

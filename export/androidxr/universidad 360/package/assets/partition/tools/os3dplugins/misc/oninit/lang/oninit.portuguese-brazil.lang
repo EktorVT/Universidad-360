@@ -1,4 +1,0 @@
-LANGUAGE portuguese-Brazil
-LANGCODE pt-br
-OS3DONINIT_DESC Gera um evento quando qualquer um l' aplicativo é carregado.
-OS3DONINIT_HELP http://www.openspace3d.com/documentation/en/plugits/misc/oninitplugit.html

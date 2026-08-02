@@ -1,5 +1,0 @@
-LANGUAGE french
-OS3DTUNNEL_DESC Relais les entrées à toutes les instances de tunnel avec le même nom
-OS3DTUNNEL_HELP http://www.openspace3d.com/documentation/fr/plugits/misc/inputtunnelplugit.html
-OS3DTUNNEL_0001 Distribue l'événement uniquement sur les autres instances
-OS3DTUNNEL_0002 Nom de tunnel

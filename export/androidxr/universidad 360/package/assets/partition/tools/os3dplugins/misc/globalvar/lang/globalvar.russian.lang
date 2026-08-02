@@ -1,7 +1,0 @@
-LANGUAGE russian
-LANGCODE ru
-OS3DGLOBALVAR_DESC Записать и изменить значение (Глобальная переменная)
-OS3DGLOBALVAR_HELP http://www.openspace3d.com/documentation/en/plugits/MISC/globalvarplugit.html
-OS3DGLOBALVAR_0001 Тип данных
-OS3DGLOBALVAR_0006 Значение
-OS3DGLOBALVAR_0007 Имя переменной

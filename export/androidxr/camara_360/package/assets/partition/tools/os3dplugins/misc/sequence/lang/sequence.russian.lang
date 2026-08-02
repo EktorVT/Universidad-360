@@ -1,6 +1,0 @@
-LANGUAGE russian
-LANGCODE ru
-OS3DSEQUENCE_DESC Sequencely отправить события
-OS3DSEQUENCE_HELP http://www.openspace3d.com/documentation/en/plugits/MISC/sequenceplugit.html
-OS3DSEQUENCE_0001 Количество, последовательность
-OS3DSEQUENCE_0002 пряжка

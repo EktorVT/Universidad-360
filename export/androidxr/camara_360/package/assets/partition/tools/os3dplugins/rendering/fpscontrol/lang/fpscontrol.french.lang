@@ -1,6 +1,0 @@
-LANGUAGE french
-OS3DFPSCONTROL_DESC Contrôle le taux d'images par secondes pour permettre de définir des paramètres automatiques
-OS3DFPSCONTROL_HELP http://www.openspace3d.com/documentation/fr/plugits/rendering/fpscontrolplugit.html
-OS3DFPSCONTROL_0016 Durée maximale du saut de FPS (ms)
-OS3DFPSCONTROL_0017 Baisser la resolution automatiquement
-OS3DFPSCONTROL_0018 FPS minimal

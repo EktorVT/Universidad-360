@@ -1,4 +1,0 @@
-LANGUAGE french
-OS3DINPUTRELAY_DESC Relais une entrée vers la sortie contenant le même numéro
-OS3DINPUTRELAY_HELP http://www.openspace3d.com/documentation/fr/plugits/misc/inputrelayplugit.html
-OS3DINPUTRELAY_0002 Nombre d'entrées

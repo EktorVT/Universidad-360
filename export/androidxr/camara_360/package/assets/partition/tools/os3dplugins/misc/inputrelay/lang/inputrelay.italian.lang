@@ -1,5 +1,0 @@
-LANGUAGE italian
-LANGCODE it
-OS3DINPUTRELAY_DESC Trasmette un input allo stesso numero in uscita
-OS3DINPUTRELAY_HELP http://www.openspace3d.com/documentation/en/plugits/misc/inputrelayplugit.html
-OS3DINPUTRELAY_0002 Numero di input

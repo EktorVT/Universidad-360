@@ -1,9 +1,0 @@
-LANGUAGE russian
-LANGCODE ru
-OS3DPHYSICTOOLS_DESC Управление физ. объектами
-OS3DPHYSICTOOLS_HELP http://www.openspace3d.com/documentation/en/plugits/physics/phytoolsplugit.html
-OS3DPHYSICTOOLS_0001 Отмена тяжести на объекте
-OS3DPHYSICTOOLS_0004 Включить авто-заморозку
-OS3DPHYSICTOOLS_0005 Объект с телом
-OS3DPHYSICTOOLS_0006 До совместного вектора
-OS3DPHYSICTOOLS_0007 Исп. локальный вектор

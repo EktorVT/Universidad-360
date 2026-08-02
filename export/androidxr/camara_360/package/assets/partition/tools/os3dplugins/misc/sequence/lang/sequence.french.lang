@@ -1,5 +1,0 @@
-LANGUAGE french
-OS3DSEQUENCE_DESC Envoi les évènements de manière séquentielle
-OS3DSEQUENCE_HELP http://www.openspace3d.com/documentation/fr/plugits/misc/sequenceplugit.html
-OS3DSEQUENCE_0001 Nombre de sorties
-OS3DSEQUENCE_0002 Boucler

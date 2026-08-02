@@ -1,9 +1,0 @@
-LANGUAGE chinese
-LANGCODE zh
-OS3DPHYSICTOOLS_DESC 管理物理机构
-OS3DPHYSICTOOLS_HELP http://www.openspace3d.com/documentation/en/plugits/physics/phytoolsplugit.html
-OS3DPHYSICTOOLS_0001 取消地球引力对身体
-OS3DPHYSICTOOLS_0004 启用自动冻结
-OS3DPHYSICTOOLS_0005 对象的身体
-OS3DPHYSICTOOLS_0006 矢量联合起来
-OS3DPHYSICTOOLS_0007 使用局部矢量

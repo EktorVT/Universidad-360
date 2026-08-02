@@ -1,9 +1,0 @@
-LANGUAGE french
-OS3DIF_DESC Compare deux valeurs (if logique)
-OS3DIF_HELP http://www.openspace3d.com/documentation/fr/plugits/misc/ifplugit.html
-OS3DIF_0001 Type de données
-OS3DIF_0002 Flotteur
-OS3DIF_0003 Hexa
-OS3DIF_0004 Int
-OS3DIF_0005 Chaîne
-OS3DIF_0006 Valeur

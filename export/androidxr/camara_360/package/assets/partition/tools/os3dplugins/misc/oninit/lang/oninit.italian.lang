@@ -1,4 +1,0 @@
-LANGUAGE italian
-LANGCODE it
-OS3DONINIT_DESC Lancia un evento quando viene caricata l'intera applicazione
-OS3DONINIT_HELP http://www.openspace3d.com/documentation/en/plugits/misc/oninitplugit.html

@@ -1,6 +1,0 @@
-LANGUAGE russian
-LANGCODE ru
-OS3DTUNNEL_DESC Реле входов для всех экземпляров тоннель с тем же именем
-OS3DTUNNEL_HELP http://www.openspace3d.com/documentation/en/plugits/MISC/inputtunnelplugit.html
-OS3DTUNNEL_0001 Отправка событий только на других экземплярах plugit тоннель
-OS3DTUNNEL_0002 Название туннеля

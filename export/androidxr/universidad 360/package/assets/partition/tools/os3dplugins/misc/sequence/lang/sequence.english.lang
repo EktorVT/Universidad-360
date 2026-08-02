@@ -1,5 +1,0 @@
-LANGUAGE English
-OS3DSEQUENCE_DESC Sequencely send out events
-OS3DSEQUENCE_HELP http://www.openspace3d.com/documentation/en/plugits/misc/sequenceplugit.html
-OS3DSEQUENCE_0001 Number of out sequence
-OS3DSEQUENCE_0002 Loop

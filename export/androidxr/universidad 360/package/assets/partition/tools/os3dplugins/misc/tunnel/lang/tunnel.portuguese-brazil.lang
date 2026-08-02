@@ -1,6 +1,0 @@
-LANGUAGE portuguese-Brazil
-LANGCODE pt-br
-OS3DTUNNEL_DESC Relé entradas para todas as instâncias do túnel com o mesmo nome
-OS3DTUNNEL_HELP http://www.openspace3d.com/documentation/en/plugits/misc/inputtunnelplugit.html
-OS3DTUNNEL_0001 Distribui l' evento somente em outras instâncias
-OS3DTUNNEL_0002 Nome do túnel

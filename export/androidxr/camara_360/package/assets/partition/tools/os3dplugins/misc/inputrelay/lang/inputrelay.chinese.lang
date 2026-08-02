@@ -1,5 +1,0 @@
-LANGUAGE chinese
-LANGCODE zh
-OS3DINPUTRELAY_DESC 继电器输入输出中的数目
-OS3DINPUTRELAY_HELP http://www.openspace3d.com/documentation/en/plugits/misc/inputrelayplugit.html
-OS3DINPUTRELAY_0002 输入的数量

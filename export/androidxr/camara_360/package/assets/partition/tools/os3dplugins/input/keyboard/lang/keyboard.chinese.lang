@@ -1,7 +1,0 @@
-LANGUAGE chinese
-LANGCODE zh
-OS3DKEYBOARD_DESC 管理键盘键
-OS3DKEYBOARD_HELP http://www.openspace3d.com/documentation/en/plugits/input/keyboardplugit.html
-OS3DKEYBOARD_0002 密钥:
-OS3DKEYBOARD_0003 模式：
-OS3DKEYBOARD_0004 没有重复键按下

@@ -1,3 +1,0 @@
-defcom goto = goto S;;
-
-fun main(s)= _on _masterchannel goto [s];;

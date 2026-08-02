@@ -1,5 +1,0 @@
-LANGUAGE portuguese-Brazil
-LANGCODE pt-br
-OS3DINPUTRELAY_DESC Entrada do relé de saída que contém o mesmo número
-OS3DINPUTRELAY_HELP http://www.openspace3d.com/documentation/en/plugits/misc/inputrelayplugit.html
-OS3DINPUTRELAY_0002 D o número ' entradas

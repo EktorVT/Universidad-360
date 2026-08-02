@@ -1,7 +1,0 @@
-LANGUAGE portuguese-Brazil
-LANGCODE pt-br
-OS3DFPSCONTROL_DESC Monitora a taxa d ' frames por segundo para permitir definir configurações automáticas
-OS3DFPSCONTROL_HELP http://www.openspace3d.com/documentation/en/plugits/rendering/fpscontrolplugit.html
-OS3DFPSCONTROL_0016 Duração máxima do salto FPS (ms)
-OS3DFPSCONTROL_0017 Automaticaly reduce resolution on low FPS
-OS3DFPSCONTROL_0018 FPS mínimo

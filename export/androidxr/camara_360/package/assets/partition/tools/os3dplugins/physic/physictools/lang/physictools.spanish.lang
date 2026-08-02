@@ -1,9 +1,0 @@
-LANGUAGE spanish
-LANGCODE es
-OS3DPHYSICTOOLS_DESC Manage physic bodies
-OS3DPHYSICTOOLS_HELP http://www.openspace3d.com/documentation/en/plugits/physics/phytoolsplugit.html
-OS3DPHYSICTOOLS_0001 Cancel gravity on body
-OS3DPHYSICTOOLS_0004 Enable auto freeze
-OS3DPHYSICTOOLS_0005 Object with body
-OS3DPHYSICTOOLS_0006 Up vector joint
-OS3DPHYSICTOOLS_0007 Use local vector

@@ -1,7 +1,0 @@
-LANGUAGE chinese
-LANGCODE zh
-OS3DFPSCONTROL_DESC 控制自动定制的帧速率
-OS3DFPSCONTROL_HELP http://www.openspace3d.com/documentation/en/plugits/rendering/fpscontrolplugit.html
-OS3DFPSCONTROL_0016 最大低 FPS 持续时间 (毫秒)
-OS3DFPSCONTROL_0017 Automaticaly reduce resolution on low FPS
-OS3DFPSCONTROL_0018 最低 FPS

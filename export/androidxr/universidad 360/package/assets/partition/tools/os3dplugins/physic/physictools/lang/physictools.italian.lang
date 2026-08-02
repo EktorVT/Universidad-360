@@ -1,9 +1,0 @@
-LANGUAGE italian
-LANGCODE it
-OS3DPHYSICTOOLS_DESC Gestisce la fisica dei corpi
-OS3DPHYSICTOOLS_HELP http://www.openspace3d.com/documentation/en/plugits/physics/phytoolsplugit.html
-OS3DPHYSICTOOLS_0001 Annulla la gravità sul corpo
-OS3DPHYSICTOOLS_0004 Attiva auto freeze
-OS3DPHYSICTOOLS_0005 Oggetto con corpo
-OS3DPHYSICTOOLS_0006 Congiungi vetori superiori
-OS3DPHYSICTOOLS_0007 Usa vettore locale
